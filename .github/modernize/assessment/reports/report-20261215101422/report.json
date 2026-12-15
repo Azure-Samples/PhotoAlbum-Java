@@ -1,0 +1,2383 @@
+{
+  "version": "1.0.0",
+  "producer": "Java AppCAT CLI",
+  "metadata": {
+    "analysisStartTime": "2026-12-15T10:14:22.369867253Z",
+    "analysisEndTime": "2026-12-15T10:14:59.810048036Z",
+    "status": "Complete",
+    "privacyMode": "Protected",
+    "privacyModeHelpUrl": "https://aka.ms/appcat-privacy-mode",
+    "targetIds": [
+      "azure-appservice",
+      "azure-container-apps",
+      "azure-aks"
+    ],
+    "targetDisplayNames": [
+      "Azure App Service",
+      "Azure Container Apps",
+      "Azure Kubernetes Service"
+    ],
+    "capabilities": [
+      "openjdk25",
+      "containerization"
+    ],
+    "os": [
+      "linux",
+      "windows"
+    ],
+    "domains": [
+      "java-upgrade",
+      "cloud-readiness",
+      "security"
+    ],
+    "mode": "full",
+    "minimumCveSeverity": "low"
+  },
+  "summary": {
+    "totalProjects": 1,
+    "totalIssues": 4,
+    "totalIncidents": 15,
+    "totalEffort": 120,
+    "charts": {
+      "severity": {
+        "mandatory": 13,
+        "optional": 2,
+        "potential": 0,
+        "information": 0
+      },
+      "category": {
+        "framework-upgrade": 12,
+        "java-version-upgrade": 3
+      }
+    }
+  },
+  "projects": [
+    {
+      "path": ".",
+      "issues": 4,
+      "storyPoints": 120,
+      "properties": {
+        "appName": "photo-album",
+        "jdkVersion": "1.8",
+        "frameworks": [
+          "Spring Boot",
+          "Spring"
+        ],
+        "languages": [
+          "Java",
+          "JavaScript",
+          "Python"
+        ],
+        "tools": [
+          "Maven"
+        ]
+      },
+      "incidents": [
+        {
+          "ruleId": "azure-java-version-01000",
+          "incidentId": "f5b232fc-2981-4109-9f4c-c0183482046e",
+          "location": "pom.xml",
+          "locationKind": "File",
+          "line": 24,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 8,
+              "severity": "mandatory"
+            },
+            "azure-appservice": {
+              "effort": 8,
+              "severity": "mandatory"
+            },
+            "azure-container-apps": {
+              "effort": 8,
+              "severity": "mandatory"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "azure-java-version-02000",
+          "incidentId": "f88d720a-6c72-4096-bed6-d800304c20eb",
+          "location": "pom.xml",
+          "locationKind": "File",
+          "line": 25,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 8,
+              "severity": "optional"
+            },
+            "azure-appservice": {
+              "effort": 8,
+              "severity": "optional"
+            },
+            "azure-container-apps": {
+              "effort": 8,
+              "severity": "optional"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "azure-java-version-02000",
+          "incidentId": "b4ebe461-781a-4cc7-b675-7af784815fb2",
+          "location": "pom.xml",
+          "locationKind": "File",
+          "line": 26,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 8,
+              "severity": "optional"
+            },
+            "azure-appservice": {
+              "effort": 8,
+              "severity": "optional"
+            },
+            "azure-container-apps": {
+              "effort": 8,
+              "severity": "optional"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "spring-framework-version-01000",
+          "incidentId": "183708c3-50da-49e8-9548-07e4d02a5184",
+          "location": "pom.xml",
+          "locationKind": "File",
+          "line": 65,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 8,
+              "severity": "mandatory"
+            },
+            "azure-appservice": {
+              "effort": 8,
+              "severity": "mandatory"
+            },
+            "azure-container-apps": {
+              "effort": 8,
+              "severity": "mandatory"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "spring-framework-version-01000",
+          "incidentId": "097d188d-9e22-4b19-8f7e-3c38ce44748b",
+          "location": "pom.xml",
+          "locationKind": "File",
+          "line": 84,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 8,
+              "severity": "mandatory"
+            },
+            "azure-appservice": {
+              "effort": 8,
+              "severity": "mandatory"
+            },
+            "azure-container-apps": {
+              "effort": 8,
+              "severity": "mandatory"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "spring-framework-version-01000",
+          "incidentId": "354c8ab4-a449-4e79-911f-85b24b1226cd",
+          "location": "pom.xml",
+          "locationKind": "File",
+          "line": 34,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 8,
+              "severity": "mandatory"
+            },
+            "azure-appservice": {
+              "effort": 8,
+              "severity": "mandatory"
+            },
+            "azure-container-apps": {
+              "effort": 8,
+              "severity": "mandatory"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "spring-framework-version-01000",
+          "incidentId": "69c2739b-ca4a-4e97-b164-f02962400ac7",
+          "location": "pom.xml",
+          "locationKind": "File",
+          "line": 46,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 8,
+              "severity": "mandatory"
+            },
+            "azure-appservice": {
+              "effort": 8,
+              "severity": "mandatory"
+            },
+            "azure-container-apps": {
+              "effort": 8,
+              "severity": "mandatory"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "spring-boot-to-azure-spring-boot-version-01000",
+          "incidentId": "6dc2f6e1-bfe6-436d-bd11-aa85bd8ced59",
+          "location": "pom.xml",
+          "locationKind": "File",
+          "line": 46,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 8,
+              "severity": "mandatory"
+            },
+            "azure-appservice": {
+              "effort": 8,
+              "severity": "mandatory"
+            },
+            "azure-container-apps": {
+              "effort": 8,
+              "severity": "mandatory"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "spring-boot-to-azure-spring-boot-version-01000",
+          "incidentId": "99517765-40f8-4314-b8e7-111f0ac98343",
+          "location": "pom.xml",
+          "locationKind": "File",
+          "line": 84,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 8,
+              "severity": "mandatory"
+            },
+            "azure-appservice": {
+              "effort": 8,
+              "severity": "mandatory"
+            },
+            "azure-container-apps": {
+              "effort": 8,
+              "severity": "mandatory"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "spring-boot-to-azure-spring-boot-version-01000",
+          "incidentId": "65e5e64d-3f36-4571-890b-00fd57434142",
+          "location": "pom.xml",
+          "locationKind": "File",
+          "line": 34,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 8,
+              "severity": "mandatory"
+            },
+            "azure-appservice": {
+              "effort": 8,
+              "severity": "mandatory"
+            },
+            "azure-container-apps": {
+              "effort": 8,
+              "severity": "mandatory"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "spring-boot-to-azure-spring-boot-version-01000",
+          "incidentId": "389a66d5-5219-4b54-8f90-e8dac61a0a45",
+          "location": "pom.xml",
+          "locationKind": "File",
+          "line": 40,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 8,
+              "severity": "mandatory"
+            },
+            "azure-appservice": {
+              "effort": 8,
+              "severity": "mandatory"
+            },
+            "azure-container-apps": {
+              "effort": 8,
+              "severity": "mandatory"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "spring-boot-to-azure-spring-boot-version-01000",
+          "incidentId": "04cf67c3-2dbf-43ab-9984-df02b30bb379",
+          "location": "pom.xml",
+          "locationKind": "File",
+          "line": 59,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 8,
+              "severity": "mandatory"
+            },
+            "azure-appservice": {
+              "effort": 8,
+              "severity": "mandatory"
+            },
+            "azure-container-apps": {
+              "effort": 8,
+              "severity": "mandatory"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "spring-boot-to-azure-spring-boot-version-01000",
+          "incidentId": "198e9798-acfc-44ab-899e-bf54dd57f1d5",
+          "location": "pom.xml",
+          "locationKind": "File",
+          "line": 98,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 8,
+              "severity": "mandatory"
+            },
+            "azure-appservice": {
+              "effort": 8,
+              "severity": "mandatory"
+            },
+            "azure-container-apps": {
+              "effort": 8,
+              "severity": "mandatory"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "spring-boot-to-azure-spring-boot-version-01000",
+          "incidentId": "9e6b582f-8175-4b6e-bf7f-ac6b3cfbd337",
+          "location": "pom.xml",
+          "locationKind": "File",
+          "line": 78,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 8,
+              "severity": "mandatory"
+            },
+            "azure-appservice": {
+              "effort": 8,
+              "severity": "mandatory"
+            },
+            "azure-container-apps": {
+              "effort": 8,
+              "severity": "mandatory"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "spring-boot-to-azure-spring-boot-version-01000",
+          "incidentId": "26589653-1a3f-4b80-a84b-8b0daed5f49b",
+          "location": "pom.xml",
+          "locationKind": "File",
+          "line": 65,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 8,
+              "severity": "mandatory"
+            },
+            "azure-appservice": {
+              "effort": 8,
+              "severity": "mandatory"
+            },
+            "azure-container-apps": {
+              "effort": 8,
+              "severity": "mandatory"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        }
+      ]
+    }
+  ],
+  "rules": {
+    "azure-java-version-01000": {
+      "id": "azure-java-version-01000",
+      "description": "The application is using a Java version that has reached the end of support. It is strongly recommended to plan and execute a migration strategy to upgrade your application to a supported Java version.\nSupported Java versions receive long-term support (LTS) from the Java community, including bug fixes and updates. Migrating to a supported version provides you with a stable and well-maintained platform for your application.",
+      "title": "Java Version Has Reached the End of Support",
+      "severity": "mandatory",
+      "effort": 8,
+      "labels": [
+        "target=azure-appservice",
+        "target=azure-aks",
+        "target=azure-container-apps",
+        "source",
+        "domain=java-upgrade",
+        "category=java-version-upgrade",
+        "version",
+        "os=windows",
+        "os=linux"
+      ]
+    },
+    "azure-java-version-02000": {
+      "id": "azure-java-version-02000",
+      "description": "The application is not using the latest LTS Java version. It is recommended to consider upgrading to the latest LTS version to take advantage of the newest language features, performance improvements, and extended support timelines.\nUpgrading to the latest LTS version ensures your application benefits from the most recent security enhancements and a longer support lifecycle.",
+      "title": "Java Version is not the latest LTS",
+      "severity": "optional",
+      "effort": 8,
+      "labels": [
+        "target=azure-appservice",
+        "target=azure-aks",
+        "target=azure-container-apps",
+        "source",
+        "domain=java-upgrade",
+        "category=java-version-upgrade",
+        "version",
+        "os=windows",
+        "os=linux"
+      ]
+    },
+    "spring-boot-to-azure-spring-boot-version-01000": {
+      "id": "spring-boot-to-azure-spring-boot-version-01000",
+      "description": "The application is using a Spring Boot version that has reached its End of OSS Support.\nWith the officially supported new versions from Spring, you can get the best experience. Here are some steps you can take to update your application to the latest version of Spring Boot:\n\n* Choose a **supported Spring Boot version**: Check out Spring Boot Support Versions and determine the most suitable supported Spring Boot version.\n\n* **Update Spring Boot version**: Update the Spring Boot version of your application. There are automated tools like Rewrite to help you with the migration.\n\n* **Address code compatibility**: Review your application's codebase for any potential compatibility issues with the target Spring Boot version. Update deprecated APIs or features, address any language or library changes, and ensure that your code follows best practices and standards.\n\n* **Test thoroughly**: Execute a comprehensive testing process to verify the compatibility and functionality of your application with the new Spring Boot version. Perform unit tests, integration tests, and system tests to validate that all components and dependencies work as expected.",
+      "title": "Spring Boot Version Has Reached the End of OSS Support",
+      "severity": "mandatory",
+      "effort": 8,
+      "links": [
+        {
+          "url": "https://learn.microsoft.com/azure/developer/java/migration/migrate-spring-boot-to-azure-container-apps",
+          "title": "Migrate Spring Boot applications to Azure Container Apps"
+        },
+        {
+          "url": "https://learn.microsoft.com/azure/container-apps/java-microservice-get-started?tabs=azure-cli",
+          "title": "Launch your first Java microservice application with managed Java components in Azure Container Apps"
+        },
+        {
+          "url": "https://spring.io/projects/spring-boot/#support",
+          "title": "Spring Boot Supported Versions"
+        },
+        {
+          "url": "https://github.com/spring-projects/spring-boot/wiki/Supported-Versions",
+          "title": "Spring Boot Support Policy"
+        }
+      ],
+      "labels": [
+        "source=springboot",
+        "target=azure-appservice",
+        "target=azure-aks",
+        "target=azure-container-apps",
+        "domain=java-upgrade",
+        "category=framework-upgrade",
+        "version",
+        "os=windows",
+        "os=linux"
+      ]
+    },
+    "spring-framework-version-01000": {
+      "id": "spring-framework-version-01000",
+      "description": "Your application is using a Spring Framework version that has reached its End of OSS Support.\nUpgrading to a supported version ensures better performance, security, and compatibility with modern tools.\n  1. Pick a Supported Version: Review the Spring Framework support policy and choose an actively supported version.\n  2. Update Your Project: Change the Spring Framework version in your pom.xml or build.gradle.\n  3. Fix Compatibility Issues: Update deprecated code, replace removed features, and ensure dependencies are compatible with the new Spring Framework version.\n  4. Thoroughly Test: Run unit, integration, and end-to-end tests to make sure everything still works after the upgrade.",
+      "title": "Spring Framework Version Has Reached the End of OSS Support",
+      "severity": "mandatory",
+      "effort": 8,
+      "links": [
+        {
+          "url": "https://spring.io/projects/spring-framework#support",
+          "title": "Spring Framework Supported Versions"
+        },
+        {
+          "url": "https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-Versions",
+          "title": "Spring Framework Support Policy"
+        }
+      ],
+      "labels": [
+        "source=spring",
+        "target=azure-appservice",
+        "target=azure-aks",
+        "target=azure-container-apps",
+        "domain=java-upgrade",
+        "category=framework-upgrade",
+        "version",
+        "os=windows",
+        "os=linux"
+      ]
+    }
+  },
+  "security": [
+    {
+      "id": "CVE-2016-1000027",
+      "title": "Pivotal Spring Framework contains unsafe Java deserialization methods",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2016-1000027](https://github.com/advisories/GHSA-4wrc-f8pq-fpqp): Pivotal Spring Framework contains unsafe Java deserialization methods\n\nSeverity: CRITICAL\n\nAffected dependencies:\n  - org.springframework:spring-web:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-web to 6.0.0 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2016-1000027](https://github.com/advisories/GHSA-4wrc-f8pq-fpqp): Pivotal Spring Framework contains unsafe Java deserialization methods\n\nSeverity: CRITICAL\n\nAffected dependencies:\n  - org.springframework:spring-web:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-web to 6.0.0 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2024-38821",
+      "title": "Spring Security vulnerable to Authorization Bypass of Static Resources in WebFlux Applications",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2024-38821](https://github.com/advisories/GHSA-c4q5-6c82-3qpw): Spring Security vulnerable to Authorization Bypass of Static Resources in WebFlux Applications\n\nSeverity: CRITICAL\n\nAffected dependencies:\n  - org.springframework.security:spring-security-web:5.7.11 (transitive via org.springframework.boot:spring-boot-starter-security declared at pom.xml:63)\n\nRecommended fix:\n  - Upgrade org.springframework.security:spring-security-web to 5.7.13 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:63"
+        ],
+        "explanation": "[CVE-2024-38821](https://github.com/advisories/GHSA-c4q5-6c82-3qpw): Spring Security vulnerable to Authorization Bypass of Static Resources in WebFlux Applications\n\nSeverity: CRITICAL\n\nAffected dependencies:\n  - org.springframework.security:spring-security-web:5.7.11 (transitive via org.springframework.boot:spring-boot-starter-security declared at pom.xml:63)\n\nRecommended fix:\n  - Upgrade org.springframework.security:spring-security-web to 5.7.13 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2025-24813",
+      "title": "Apache Tomcat: Potential RCE and/or information disclosure and/or information corruption with partial PUT",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2025-24813](https://github.com/advisories/GHSA-83qj-6fr2-vhqg): Apache Tomcat: Potential RCE and/or information disclosure and/or information corruption with partial PUT\n\nSeverity: CRITICAL\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.99 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2025-24813](https://github.com/advisories/GHSA-83qj-6fr2-vhqg): Apache Tomcat: Potential RCE and/or information disclosure and/or information corruption with partial PUT\n\nSeverity: CRITICAL\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.99 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-22732",
+      "title": "Spring Security HTTP Headers Are not Written Under Some Conditions",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2026-22732](https://github.com/advisories/GHSA-mf92-479x-3373): Spring Security HTTP Headers Are not Written Under Some Conditions\n\nSeverity: CRITICAL\n\nAffected dependencies:\n  - org.springframework.security:spring-security-web:5.7.11 (transitive via org.springframework.boot:spring-boot-starter-security declared at pom.xml:63)\n\nRecommended fix:\n  - Upgrade org.springframework.security:spring-security-web to a release outside the affected range <= 5.7.14 (no first patched version is listed for this release line)",
+      "evidence": {
+        "files": [
+          "pom.xml:63"
+        ],
+        "explanation": "[CVE-2026-22732](https://github.com/advisories/GHSA-mf92-479x-3373): Spring Security HTTP Headers Are not Written Under Some Conditions\n\nSeverity: CRITICAL\n\nAffected dependencies:\n  - org.springframework.security:spring-security-web:5.7.11 (transitive via org.springframework.boot:spring-boot-starter-security declared at pom.xml:63)\n\nRecommended fix:\n  - Upgrade org.springframework.security:spring-security-web to a release outside the affected range <= 5.7.14 (no first patched version is listed for this release line)"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-40477",
+      "title": "Improper restriction of the scope of accessible objects in Thymeleaf expressions",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2026-40477](https://github.com/advisories/GHSA-r4v4-5mwr-2fwr): Improper restriction of the scope of accessible objects in Thymeleaf expressions\n\nSeverity: CRITICAL\n\nAffected dependencies:\n  - org.thymeleaf:thymeleaf:3.0.15.RELEASE (transitive via org.springframework.boot:spring-boot-starter-thymeleaf declared at pom.xml:38)\n  - org.thymeleaf:thymeleaf-spring5:3.0.15.RELEASE (transitive via org.springframework.boot:spring-boot-starter-thymeleaf declared at pom.xml:38)\n\nRecommended fix:\n  - Upgrade org.thymeleaf:thymeleaf to 3.1.4.RELEASE or a later non-vulnerable version\n  - Upgrade org.thymeleaf:thymeleaf-spring5 to 3.1.4.RELEASE or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:38"
+        ],
+        "explanation": "[CVE-2026-40477](https://github.com/advisories/GHSA-r4v4-5mwr-2fwr): Improper restriction of the scope of accessible objects in Thymeleaf expressions\n\nSeverity: CRITICAL\n\nAffected dependencies:\n  - org.thymeleaf:thymeleaf:3.0.15.RELEASE (transitive via org.springframework.boot:spring-boot-starter-thymeleaf declared at pom.xml:38)\n  - org.thymeleaf:thymeleaf-spring5:3.0.15.RELEASE (transitive via org.springframework.boot:spring-boot-starter-thymeleaf declared at pom.xml:38)\n\nRecommended fix:\n  - Upgrade org.thymeleaf:thymeleaf to 3.1.4.RELEASE or a later non-vulnerable version\n  - Upgrade org.thymeleaf:thymeleaf-spring5 to 3.1.4.RELEASE or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-40478",
+      "title": "Improper neutralization of specific syntax patterns for unauthorized expressions in Thymeleaf",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2026-40478](https://github.com/advisories/GHSA-xjw8-8c5c-9r79): Improper neutralization of specific syntax patterns for unauthorized expressions in Thymeleaf\n\nSeverity: CRITICAL\n\nAffected dependencies:\n  - org.thymeleaf:thymeleaf:3.0.15.RELEASE (transitive via org.springframework.boot:spring-boot-starter-thymeleaf declared at pom.xml:38)\n  - org.thymeleaf:thymeleaf-spring5:3.0.15.RELEASE (transitive via org.springframework.boot:spring-boot-starter-thymeleaf declared at pom.xml:38)\n\nRecommended fix:\n  - Upgrade org.thymeleaf:thymeleaf to 3.1.4.RELEASE or a later non-vulnerable version\n  - Upgrade org.thymeleaf:thymeleaf-spring5 to 3.1.4.RELEASE or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:38"
+        ],
+        "explanation": "[CVE-2026-40478](https://github.com/advisories/GHSA-xjw8-8c5c-9r79): Improper neutralization of specific syntax patterns for unauthorized expressions in Thymeleaf\n\nSeverity: CRITICAL\n\nAffected dependencies:\n  - org.thymeleaf:thymeleaf:3.0.15.RELEASE (transitive via org.springframework.boot:spring-boot-starter-thymeleaf declared at pom.xml:38)\n  - org.thymeleaf:thymeleaf-spring5:3.0.15.RELEASE (transitive via org.springframework.boot:spring-boot-starter-thymeleaf declared at pom.xml:38)\n\nRecommended fix:\n  - Upgrade org.thymeleaf:thymeleaf to 3.1.4.RELEASE or a later non-vulnerable version\n  - Upgrade org.thymeleaf:thymeleaf-spring5 to 3.1.4.RELEASE or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-41293",
+      "title": "Apache Tomcat - HTTP/2 request headers not validated",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2026-41293](https://github.com/advisories/GHSA-r29c-68gh-xp6x): Apache Tomcat - HTTP/2 request headers not validated\n\nSeverity: CRITICAL\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.118 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2026-41293](https://github.com/advisories/GHSA-r29c-68gh-xp6x): Apache Tomcat - HTTP/2 request headers not validated\n\nSeverity: CRITICAL\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.118 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-41901",
+      "title": "Sandboxed Thymeleaf expressions vulnerable to improper recognition of unauthorized syntax patterns",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2026-41901](https://github.com/advisories/GHSA-c9ph-gxww-7744): Sandboxed Thymeleaf expressions vulnerable to improper recognition of unauthorized syntax patterns\n\nSeverity: CRITICAL\n\nAffected dependencies:\n  - org.thymeleaf:thymeleaf:3.0.15.RELEASE (transitive via org.springframework.boot:spring-boot-starter-thymeleaf declared at pom.xml:38)\n  - org.thymeleaf:thymeleaf-spring5:3.0.15.RELEASE (transitive via org.springframework.boot:spring-boot-starter-thymeleaf declared at pom.xml:38)\n\nRecommended fix:\n  - Upgrade org.thymeleaf:thymeleaf to 3.1.5.RELEASE or a later non-vulnerable version\n  - Upgrade org.thymeleaf:thymeleaf-spring5 to 3.1.5.RELEASE or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:38"
+        ],
+        "explanation": "[CVE-2026-41901](https://github.com/advisories/GHSA-c9ph-gxww-7744): Sandboxed Thymeleaf expressions vulnerable to improper recognition of unauthorized syntax patterns\n\nSeverity: CRITICAL\n\nAffected dependencies:\n  - org.thymeleaf:thymeleaf:3.0.15.RELEASE (transitive via org.springframework.boot:spring-boot-starter-thymeleaf declared at pom.xml:38)\n  - org.thymeleaf:thymeleaf-spring5:3.0.15.RELEASE (transitive via org.springframework.boot:spring-boot-starter-thymeleaf declared at pom.xml:38)\n\nRecommended fix:\n  - Upgrade org.thymeleaf:thymeleaf to 3.1.5.RELEASE or a later non-vulnerable version\n  - Upgrade org.thymeleaf:thymeleaf-spring5 to 3.1.5.RELEASE or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-43512",
+      "title": "Apache Tomcat - Digest authenticator will authenticate any unknown user",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2026-43512](https://github.com/advisories/GHSA-h6fc-48rj-7qqh): Apache Tomcat - Digest authenticator will authenticate any unknown user\n\nSeverity: CRITICAL\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.118 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2026-43512](https://github.com/advisories/GHSA-h6fc-48rj-7qqh): Apache Tomcat - Digest authenticator will authenticate any unknown user\n\nSeverity: CRITICAL\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.118 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-43515",
+      "title": "Apache Tomcat - Security constraints not correctly applied",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2026-43515](https://github.com/advisories/GHSA-5m62-pw8w-7w9f): Apache Tomcat - Security constraints not correctly applied\n\nSeverity: CRITICAL\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.118 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2026-43515](https://github.com/advisories/GHSA-5m62-pw8w-7w9f): Apache Tomcat - Security constraints not correctly applied\n\nSeverity: CRITICAL\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.118 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-47884",
+      "title": "Spring Framework Improper Path Limitation in XsltView",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2026-47884](https://github.com/advisories/GHSA-pc63-qcmh-9cmg): Spring Framework Improper Path Limitation in XsltView\n\nSeverity: CRITICAL\n\nAffected dependencies:\n  - org.springframework:spring-webmvc:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-webmvc to a release outside the affected range >= 5.3.0, <= 5.3.49 (no first patched version is listed for this release line)",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2026-47884](https://github.com/advisories/GHSA-pc63-qcmh-9cmg): Spring Framework Improper Path Limitation in XsltView\n\nSeverity: CRITICAL\n\nAffected dependencies:\n  - org.springframework:spring-webmvc:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-webmvc to a release outside the affected range >= 5.3.0, <= 5.3.49 (no first patched version is listed for this release line)"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-55276",
+      "title": "Apache Tomcat has an Always-Incorrect Control Flow Implementation vulnerability",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2026-55276](https://github.com/advisories/GHSA-mqg3-r7h5-24x4): Apache Tomcat has an Always-Incorrect Control Flow Implementation vulnerability\n\nSeverity: CRITICAL\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.119 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2026-55276](https://github.com/advisories/GHSA-mqg3-r7h5-24x4): Apache Tomcat has an Always-Incorrect Control Flow Implementation vulnerability\n\nSeverity: CRITICAL\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.119 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-65182",
+      "title": "Apache Tomcat has an Improper Access Control, Incorrect Authorization vulnerability",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2026-65182](https://github.com/advisories/GHSA-gcx9-497g-6cp6): Apache Tomcat has an Improper Access Control, Incorrect Authorization vulnerability\n\nSeverity: CRITICAL\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.121 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2026-65182](https://github.com/advisories/GHSA-gcx9-497g-6cp6): Apache Tomcat has an Improper Access Control, Incorrect Authorization vulnerability\n\nSeverity: CRITICAL\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.121 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-65905",
+      "title": "Apache Tomcat's DIGEST authenticator has an Authentication Bypass by Capture-replay vulnerability",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2026-65905](https://github.com/advisories/GHSA-9xv2-5v5q-p794): Apache Tomcat's DIGEST authenticator has an Authentication Bypass by Capture-replay vulnerability\n\nSeverity: CRITICAL\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.121 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2026-65905](https://github.com/advisories/GHSA-9xv2-5v5q-p794): Apache Tomcat's DIGEST authenticator has an Authentication Bypass by Capture-replay vulnerability\n\nSeverity: CRITICAL\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.121 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-68525",
+      "title": "Apache Tomcat's FORM authentication process has an Incorrect Authorization vulnerability",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2026-68525](https://github.com/advisories/GHSA-h3x4-894j-xpx5): Apache Tomcat's FORM authentication process has an Incorrect Authorization vulnerability\n\nSeverity: CRITICAL\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.121 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2026-68525](https://github.com/advisories/GHSA-h3x4-894j-xpx5): Apache Tomcat's FORM authentication process has an Incorrect Authorization vulnerability\n\nSeverity: CRITICAL\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.121 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2022-1471",
+      "title": "SnakeYaml Constructor Deserialization Remote Code Execution",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2022-1471](https://github.com/advisories/GHSA-mjmj-j48q-9wg2): SnakeYaml Constructor Deserialization Remote Code Execution\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.yaml:snakeyaml:1.30 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.yaml:snakeyaml to 2.0 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2022-1471](https://github.com/advisories/GHSA-mjmj-j48q-9wg2): SnakeYaml Constructor Deserialization Remote Code Execution\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.yaml:snakeyaml:1.30 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.yaml:snakeyaml to 2.0 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2022-25857",
+      "title": "Uncontrolled Resource Consumption in snakeyaml",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2022-25857](https://github.com/advisories/GHSA-3mc7-4q67-w48m): Uncontrolled Resource Consumption in snakeyaml\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.yaml:snakeyaml:1.30 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.yaml:snakeyaml to 1.31 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2022-25857](https://github.com/advisories/GHSA-3mc7-4q67-w48m): Uncontrolled Resource Consumption in snakeyaml\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.yaml:snakeyaml:1.30 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.yaml:snakeyaml to 1.31 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2022-45868",
+      "title": "Password exposure in H2 Database ",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2022-45868](https://github.com/advisories/GHSA-22wj-vf5f-wrvj): Password exposure in H2 Database \n\nSeverity: HIGH\n\nAffected dependencies:\n  - com.h2database:h2:2.1.214 declared at pom.xml:89 (declared at pom.xml:89)\n\nRecommended fix:\n  - Upgrade com.h2database:h2 to 2.2.220 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:89"
+        ],
+        "explanation": "[CVE-2022-45868](https://github.com/advisories/GHSA-22wj-vf5f-wrvj): Password exposure in H2 Database \n\nSeverity: HIGH\n\nAffected dependencies:\n  - com.h2database:h2:2.1.214 declared at pom.xml:89 (declared at pom.xml:89)\n\nRecommended fix:\n  - Upgrade com.h2database:h2 to 2.2.220 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2023-6378",
+      "title": "logback serialization vulnerability",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2023-6378](https://github.com/advisories/GHSA-vmq6-5m68-f53m): logback serialization vulnerability\n\nSeverity: HIGH\n\nAffected dependencies:\n  - ch.qos.logback:logback-core:1.2.12 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n  - ch.qos.logback:logback-classic:1.2.12 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade ch.qos.logback:logback-core to 1.2.13 or a later non-vulnerable version\n  - Upgrade ch.qos.logback:logback-classic to 1.2.13 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2023-6378](https://github.com/advisories/GHSA-vmq6-5m68-f53m): logback serialization vulnerability\n\nSeverity: HIGH\n\nAffected dependencies:\n  - ch.qos.logback:logback-core:1.2.12 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n  - ch.qos.logback:logback-classic:1.2.12 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade ch.qos.logback:logback-core to 1.2.13 or a later non-vulnerable version\n  - Upgrade ch.qos.logback:logback-classic to 1.2.13 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2023-6481",
+      "title": "Logback is vulnerable to an attacker mounting a Denial-Of-Service attack by sending poisoned data",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2023-6481](https://github.com/advisories/GHSA-gm62-rw4g-vrc4): Logback is vulnerable to an attacker mounting a Denial-Of-Service attack by sending poisoned data\n\nSeverity: HIGH\n\nAffected dependencies:\n  - ch.qos.logback:logback-core:1.2.12 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade ch.qos.logback:logback-core to 1.2.13 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2023-6481](https://github.com/advisories/GHSA-gm62-rw4g-vrc4): Logback is vulnerable to an attacker mounting a Denial-Of-Service attack by sending poisoned data\n\nSeverity: HIGH\n\nAffected dependencies:\n  - ch.qos.logback:logback-core:1.2.12 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade ch.qos.logback:logback-core to 1.2.13 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2024-22243",
+      "title": "Spring Web vulnerable to Open Redirect or Server Side Request Forgery",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2024-22243](https://github.com/advisories/GHSA-ccgv-vj62-xf9h): Spring Web vulnerable to Open Redirect or Server Side Request Forgery\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.springframework:spring-web:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-web to 5.3.32 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2024-22243](https://github.com/advisories/GHSA-ccgv-vj62-xf9h): Spring Web vulnerable to Open Redirect or Server Side Request Forgery\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.springframework:spring-web:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-web to 5.3.32 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2024-22257",
+      "title": "Erroneous authentication pass in Spring Security",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2024-22257](https://github.com/advisories/GHSA-f3jh-qvm4-mg39): Erroneous authentication pass in Spring Security\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.springframework.security:spring-security-core:5.7.11 (transitive via org.springframework.boot:spring-boot-starter-security declared at pom.xml:63)\n\nRecommended fix:\n  - Upgrade org.springframework.security:spring-security-core to 5.7.12 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:63"
+        ],
+        "explanation": "[CVE-2024-22257](https://github.com/advisories/GHSA-f3jh-qvm4-mg39): Erroneous authentication pass in Spring Security\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.springframework.security:spring-security-core:5.7.11 (transitive via org.springframework.boot:spring-boot-starter-security declared at pom.xml:63)\n\nRecommended fix:\n  - Upgrade org.springframework.security:spring-security-core to 5.7.12 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2024-22259",
+      "title": "Spring Framework URL Parsing with Host Validation Vulnerability",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2024-22259](https://github.com/advisories/GHSA-hgjh-9rj2-g67j): Spring Framework URL Parsing with Host Validation Vulnerability\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.springframework:spring-web:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-web to 5.3.33 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2024-22259](https://github.com/advisories/GHSA-hgjh-9rj2-g67j): Spring Framework URL Parsing with Host Validation Vulnerability\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.springframework:spring-web:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-web to 5.3.33 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2024-22262",
+      "title": "Spring Framework URL Parsing with Host Validation",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2024-22262](https://github.com/advisories/GHSA-2wrp-6fg6-hmc5): Spring Framework URL Parsing with Host Validation\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.springframework:spring-web:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-web to 5.3.34 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2024-22262](https://github.com/advisories/GHSA-2wrp-6fg6-hmc5): Spring Framework URL Parsing with Host Validation\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.springframework:spring-web:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-web to 5.3.34 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2024-34750",
+      "title": "Apache Tomcat - Denial of Service",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2024-34750](https://github.com/advisories/GHSA-wm9w-rjj3-j356): Apache Tomcat - Denial of Service\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.90 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2024-34750](https://github.com/advisories/GHSA-wm9w-rjj3-j356): Apache Tomcat - Denial of Service\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.90 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2024-38286",
+      "title": "Apache Tomcat Allocation of Resources Without Limits or Throttling vulnerability",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2024-38286](https://github.com/advisories/GHSA-7jqf-v358-p8g7): Apache Tomcat Allocation of Resources Without Limits or Throttling vulnerability\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.90 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2024-38286](https://github.com/advisories/GHSA-7jqf-v358-p8g7): Apache Tomcat Allocation of Resources Without Limits or Throttling vulnerability\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.90 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2024-38816",
+      "title": "Path traversal vulnerability in functional web frameworks",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2024-38816](https://github.com/advisories/GHSA-cx7f-g6mp-7hqm): Path traversal vulnerability in functional web frameworks\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.springframework:spring-webmvc:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-webmvc to a release outside the affected range >= 5.3.0, <= 5.3.39 (no first patched version is listed for this release line)",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2024-38816](https://github.com/advisories/GHSA-cx7f-g6mp-7hqm): Path traversal vulnerability in functional web frameworks\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.springframework:spring-webmvc:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-webmvc to a release outside the affected range >= 5.3.0, <= 5.3.39 (no first patched version is listed for this release line)"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2024-38819",
+      "title": "Spring Framework Path Traversal vulnerability",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2024-38819](https://github.com/advisories/GHSA-g5vr-rgqm-vf78): Spring Framework Path Traversal vulnerability\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.springframework:spring-webmvc:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-webmvc to a release outside the affected range <= 5.3.40 (no first patched version is listed for this release line)",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2024-38819](https://github.com/advisories/GHSA-g5vr-rgqm-vf78): Spring Framework Path Traversal vulnerability\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.springframework:spring-webmvc:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-webmvc to a release outside the affected range <= 5.3.40 (no first patched version is listed for this release line)"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2024-47554",
+      "title": "Apache Commons IO: Possible denial of service attack on untrusted input to XmlStreamReader",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2024-47554](https://github.com/advisories/GHSA-78wr-2p64-hpwj): Apache Commons IO: Possible denial of service attack on untrusted input to XmlStreamReader\n\nSeverity: HIGH\n\nAffected dependencies:\n  - commons-io:commons-io:2.11.0 declared at pom.xml:69 (declared at pom.xml:69)\n\nRecommended fix:\n  - Upgrade commons-io:commons-io to 2.14.0 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:69"
+        ],
+        "explanation": "[CVE-2024-47554](https://github.com/advisories/GHSA-78wr-2p64-hpwj): Apache Commons IO: Possible denial of service attack on untrusted input to XmlStreamReader\n\nSeverity: HIGH\n\nAffected dependencies:\n  - commons-io:commons-io:2.11.0 declared at pom.xml:69 (declared at pom.xml:69)\n\nRecommended fix:\n  - Upgrade commons-io:commons-io to 2.14.0 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2024-50379",
+      "title": "Apache Tomcat Time-of-check Time-of-use (TOCTOU) Race Condition vulnerability",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2024-50379](https://github.com/advisories/GHSA-5j33-cvvr-w245): Apache Tomcat Time-of-check Time-of-use (TOCTOU) Race Condition vulnerability\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.98 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2024-50379](https://github.com/advisories/GHSA-5j33-cvvr-w245): Apache Tomcat Time-of-check Time-of-use (TOCTOU) Race Condition vulnerability\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.98 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2024-56337",
+      "title": "Apache Tomcat Time-of-check Time-of-use (TOCTOU) Race Condition vulnerability",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2024-56337](https://github.com/advisories/GHSA-27hp-xhwr-wr2m): Apache Tomcat Time-of-check Time-of-use (TOCTOU) Race Condition vulnerability\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.98 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2024-56337](https://github.com/advisories/GHSA-27hp-xhwr-wr2m): Apache Tomcat Time-of-check Time-of-use (TOCTOU) Race Condition vulnerability\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.98 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2025-22228",
+      "title": "Spring Security Does Not Enforce Password Length",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2025-22228](https://github.com/advisories/GHSA-mg83-c7gq-rv5c): Spring Security Does Not Enforce Password Length\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.springframework.security:spring-security-crypto:5.7.11 (transitive via org.springframework.boot:spring-boot-starter-security declared at pom.xml:63)\n\nRecommended fix:\n  - Upgrade org.springframework.security:spring-security-crypto to 5.7.16 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:63"
+        ],
+        "explanation": "[CVE-2025-22228](https://github.com/advisories/GHSA-mg83-c7gq-rv5c): Spring Security Does Not Enforce Password Length\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.springframework.security:spring-security-crypto:5.7.11 (transitive via org.springframework.boot:spring-boot-starter-security declared at pom.xml:63)\n\nRecommended fix:\n  - Upgrade org.springframework.security:spring-security-crypto to 5.7.16 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2025-22235",
+      "title": "Spring Boot EndpointRequest.to() creates wrong matcher if actuator endpoint is not exposed",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2025-22235](https://github.com/advisories/GHSA-rc42-6c7j-7h5r): Spring Boot EndpointRequest.to() creates wrong matcher if actuator endpoint is not exposed\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.springframework.boot:spring-boot:2.7.18 (transitive via org.springframework.boot:spring-boot-devtools declared at pom.xml:96)\n\nRecommended fix:\n  - Upgrade org.springframework.boot:spring-boot to a release outside the affected range <= 2.7.24.2 (no first patched version is listed for this release line)",
+      "evidence": {
+        "files": [
+          "pom.xml:96"
+        ],
+        "explanation": "[CVE-2025-22235](https://github.com/advisories/GHSA-rc42-6c7j-7h5r): Spring Boot EndpointRequest.to() creates wrong matcher if actuator endpoint is not exposed\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.springframework.boot:spring-boot:2.7.18 (transitive via org.springframework.boot:spring-boot-devtools declared at pom.xml:96)\n\nRecommended fix:\n  - Upgrade org.springframework.boot:spring-boot to a release outside the affected range <= 2.7.24.2 (no first patched version is listed for this release line)"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2025-41249",
+      "title": "Spring Framework annotation detection mechanism may result in improper authorization",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2025-41249](https://github.com/advisories/GHSA-jmp9-x22r-554x): Spring Framework annotation detection mechanism may result in improper authorization\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.springframework:spring-core:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-test declared at pom.xml:82)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-core to a release outside the affected range >= 5.3.0, <= 5.3.44 (no first patched version is listed for this release line)",
+      "evidence": {
+        "files": [
+          "pom.xml:82"
+        ],
+        "explanation": "[CVE-2025-41249](https://github.com/advisories/GHSA-jmp9-x22r-554x): Spring Framework annotation detection mechanism may result in improper authorization\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.springframework:spring-core:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-test declared at pom.xml:82)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-core to a release outside the affected range >= 5.3.0, <= 5.3.44 (no first patched version is listed for this release line)"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2025-48988",
+      "title": "Apache Tomcat - DoS in multipart upload",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2025-48988](https://github.com/advisories/GHSA-h3gc-qfqq-6h8f): Apache Tomcat - DoS in multipart upload\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.106 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2025-48988](https://github.com/advisories/GHSA-h3gc-qfqq-6h8f): Apache Tomcat - DoS in multipart upload\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.106 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2025-48989",
+      "title": "Apache Tomcat Improper Resource Shutdown or Release vulnerability",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2025-48989](https://github.com/advisories/GHSA-gqp3-2cvr-x8m3): Apache Tomcat Improper Resource Shutdown or Release vulnerability\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.108 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2025-48989](https://github.com/advisories/GHSA-gqp3-2cvr-x8m3): Apache Tomcat Improper Resource Shutdown or Release vulnerability\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.108 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2025-52520",
+      "title": "Apache Tomcat Catalina is vulnerable to DoS attack through bypassing of size limits",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2025-52520](https://github.com/advisories/GHSA-wr62-c79q-cv37): Apache Tomcat Catalina is vulnerable to DoS attack through bypassing of size limits\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.107 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2025-52520](https://github.com/advisories/GHSA-wr62-c79q-cv37): Apache Tomcat Catalina is vulnerable to DoS attack through bypassing of size limits\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.107 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2025-52999",
+      "title": "jackson-core can throw a StackoverflowError when processing deeply nested data",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2025-52999](https://github.com/advisories/GHSA-h46c-h94j-95f3): jackson-core can throw a StackoverflowError when processing deeply nested data\n\nSeverity: HIGH\n\nAffected dependencies:\n  - com.fasterxml.jackson.core:jackson-core:2.13.5 (transitive via org.springframework.boot:spring-boot-starter-json declared at pom.xml:76)\n\nRecommended fix:\n  - Upgrade com.fasterxml.jackson.core:jackson-core to 2.15.0 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:76"
+        ],
+        "explanation": "[CVE-2025-52999](https://github.com/advisories/GHSA-h46c-h94j-95f3): jackson-core can throw a StackoverflowError when processing deeply nested data\n\nSeverity: HIGH\n\nAffected dependencies:\n  - com.fasterxml.jackson.core:jackson-core:2.13.5 (transitive via org.springframework.boot:spring-boot-starter-json declared at pom.xml:76)\n\nRecommended fix:\n  - Upgrade com.fasterxml.jackson.core:jackson-core to 2.15.0 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2025-53506",
+      "title": "Apache Tomcat Coyote vulnerable to Denial of Service via excessive HTTP/2 streams",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2025-53506](https://github.com/advisories/GHSA-25xr-qj8w-c4vf): Apache Tomcat Coyote vulnerable to Denial of Service via excessive HTTP/2 streams\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.107 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2025-53506](https://github.com/advisories/GHSA-25xr-qj8w-c4vf): Apache Tomcat Coyote vulnerable to Denial of Service via excessive HTTP/2 streams\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.107 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2025-55752",
+      "title": "Apache Tomcat Vulnerable to Relative Path Traversal",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2025-55752](https://github.com/advisories/GHSA-wmwf-9ccg-fff5): Apache Tomcat Vulnerable to Relative Path Traversal\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.109 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2025-55752](https://github.com/advisories/GHSA-wmwf-9ccg-fff5): Apache Tomcat Vulnerable to Relative Path Traversal\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.109 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-24400",
+      "title": "AssertJ has XML External Entity (XXE) vulnerability when parsing untrusted XML via isXmlEqualTo assertion",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2026-24400](https://github.com/advisories/GHSA-rqfh-9r24-8c9r): AssertJ has XML External Entity (XXE) vulnerability when parsing untrusted XML via isXmlEqualTo assertion\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.assertj:assertj-core:3.22.0 (transitive via org.springframework.boot:spring-boot-starter-test declared at pom.xml:82)\n\nRecommended fix:\n  - Upgrade org.assertj:assertj-core to 3.27.7 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:82"
+        ],
+        "explanation": "[CVE-2026-24400](https://github.com/advisories/GHSA-rqfh-9r24-8c9r): AssertJ has XML External Entity (XXE) vulnerability when parsing untrusted XML via isXmlEqualTo assertion\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.assertj:assertj-core:3.22.0 (transitive via org.springframework.boot:spring-boot-starter-test declared at pom.xml:82)\n\nRecommended fix:\n  - Upgrade org.assertj:assertj-core to 3.27.7 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-24734",
+      "title": "Apache Tomcat has an Improper Input Validation vulnerability",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2026-24734](https://github.com/advisories/GHSA-mgp5-rv84-w37q): Apache Tomcat has an Improper Input Validation vulnerability\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.115 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2026-24734](https://github.com/advisories/GHSA-mgp5-rv84-w37q): Apache Tomcat has an Improper Input Validation vulnerability\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.115 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-24880",
+      "title": "Apache Tomcat has an HTTP Request/Response Smuggling vulnerability",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2026-24880](https://github.com/advisories/GHSA-563x-q5rq-57qp): Apache Tomcat has an HTTP Request/Response Smuggling vulnerability\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.116 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2026-24880](https://github.com/advisories/GHSA-563x-q5rq-57qp): Apache Tomcat has an HTTP Request/Response Smuggling vulnerability\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.116 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-34483",
+      "title": "Apache Tomcat has an Improper Encoding or Escaping of Output vulnerability in the JsonAccessLogValve",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2026-34483](https://github.com/advisories/GHSA-rv64-5gf8-9qq8): Apache Tomcat has an Improper Encoding or Escaping of Output vulnerability in the JsonAccessLogValve\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.116 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2026-34483](https://github.com/advisories/GHSA-rv64-5gf8-9qq8): Apache Tomcat has an Improper Encoding or Escaping of Output vulnerability in the JsonAccessLogValve\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.116 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-34487",
+      "title": "Apache Tomcat vulnerable to Insertion of Sensitive Information into Log File",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2026-34487](https://github.com/advisories/GHSA-x4m4-345f-5h5g): Apache Tomcat vulnerable to Insertion of Sensitive Information into Log File\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.117 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2026-34487](https://github.com/advisories/GHSA-x4m4-345f-5h5g): Apache Tomcat vulnerable to Insertion of Sensitive Information into Log File\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.117 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-40972",
+      "title": "Spring Boot DevTools remote secret comparison is vulnerable to timing attacks",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2026-40972](https://github.com/advisories/GHSA-56v8-86gj-66jp): Spring Boot DevTools remote secret comparison is vulnerable to timing attacks\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.springframework.boot:spring-boot-devtools:2.7.18 declared at pom.xml:96 (declared at pom.xml:96)\n\nRecommended fix:\n  - Upgrade org.springframework.boot:spring-boot-devtools to a release outside the affected range <= 2.7.32 (no first patched version is listed for this release line)",
+      "evidence": {
+        "files": [
+          "pom.xml:96"
+        ],
+        "explanation": "[CVE-2026-40972](https://github.com/advisories/GHSA-56v8-86gj-66jp): Spring Boot DevTools remote secret comparison is vulnerable to timing attacks\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.springframework.boot:spring-boot-devtools:2.7.18 declared at pom.xml:96 (declared at pom.xml:96)\n\nRecommended fix:\n  - Upgrade org.springframework.boot:spring-boot-devtools to a release outside the affected range <= 2.7.32 (no first patched version is listed for this release line)"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-40973",
+      "title": "Spring Boot accepts predictable temp directory without ownership verification",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2026-40973](https://github.com/advisories/GHSA-wwpq-f5c3-7hvx): Spring Boot accepts predictable temp directory without ownership verification\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.springframework.boot:spring-boot:2.7.18 (transitive via org.springframework.boot:spring-boot-devtools declared at pom.xml:96)\n\nRecommended fix:\n  - Upgrade org.springframework.boot:spring-boot to a release outside the affected range <= 2.7.32 (no first patched version is listed for this release line)",
+      "evidence": {
+        "files": [
+          "pom.xml:96"
+        ],
+        "explanation": "[CVE-2026-40973](https://github.com/advisories/GHSA-wwpq-f5c3-7hvx): Spring Boot accepts predictable temp directory without ownership verification\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.springframework.boot:spring-boot:2.7.18 (transitive via org.springframework.boot:spring-boot-devtools declared at pom.xml:96)\n\nRecommended fix:\n  - Upgrade org.springframework.boot:spring-boot to a release outside the affected range <= 2.7.32 (no first patched version is listed for this release line)"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-41284",
+      "title": "Apache Tomcat: Unbounded read in WebDAV LOCK and  PROPFIND handling",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2026-41284](https://github.com/advisories/GHSA-gx5v-xp9w-j4cg): Apache Tomcat: Unbounded read in WebDAV LOCK and  PROPFIND handling\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.118 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2026-41284](https://github.com/advisories/GHSA-gx5v-xp9w-j4cg): Apache Tomcat: Unbounded read in WebDAV LOCK and  PROPFIND handling\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.118 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-41716",
+      "title": "Spring Data Commons: Heap exhaustion from unbounded property-lookup cache retaining crafted string keys",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2026-41716](https://github.com/advisories/GHSA-9fw2-h3hf-293r): Spring Data Commons: Heap exhaustion from unbounded property-lookup cache retaining crafted string keys\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.springframework.data:spring-data-commons:2.7.18 (transitive via org.springframework.boot:spring-boot-starter-data-jpa declared at pom.xml:44)\n\nRecommended fix:\n  - Upgrade org.springframework.data:spring-data-commons to a release outside the affected range <= 2.7.19 (no first patched version is listed for this release line)",
+      "evidence": {
+        "files": [
+          "pom.xml:44"
+        ],
+        "explanation": "[CVE-2026-41716](https://github.com/advisories/GHSA-9fw2-h3hf-293r): Spring Data Commons: Heap exhaustion from unbounded property-lookup cache retaining crafted string keys\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.springframework.data:spring-data-commons:2.7.18 (transitive via org.springframework.boot:spring-boot-starter-data-jpa declared at pom.xml:44)\n\nRecommended fix:\n  - Upgrade org.springframework.data:spring-data-commons to a release outside the affected range <= 2.7.19 (no first patched version is listed for this release line)"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-41842",
+      "title": "Spring Framework Denial of Service via Versioned Resources in Spring MVC and WebFlux",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2026-41842](https://github.com/advisories/GHSA-x23c-287f-qqv5): Spring Framework Denial of Service via Versioned Resources in Spring MVC and WebFlux\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.springframework:spring-webmvc:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-webmvc to a release outside the affected range <= 5.3.39 (no first patched version is listed for this release line)",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2026-41842](https://github.com/advisories/GHSA-x23c-287f-qqv5): Spring Framework Denial of Service via Versioned Resources in Spring MVC and WebFlux\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.springframework:spring-webmvc:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-webmvc to a release outside the affected range <= 5.3.39 (no first patched version is listed for this release line)"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-41845",
+      "title": "Spring Framework Cross-site Scripting via JavaScriptUtils",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2026-41845](https://github.com/advisories/GHSA-3chg-m5w7-qfv5): Spring Framework Cross-site Scripting via JavaScriptUtils\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.springframework:spring-webmvc:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-webmvc to a release outside the affected range <= 5.3.39 (no first patched version is listed for this release line)",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2026-41845](https://github.com/advisories/GHSA-3chg-m5w7-qfv5): Spring Framework Cross-site Scripting via JavaScriptUtils\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.springframework:spring-webmvc:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-webmvc to a release outside the affected range <= 5.3.39 (no first patched version is listed for this release line)"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-41849",
+      "title": "Spring Framework Denial of Service via Integer Overflow in SpEL Expressions",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2026-41849](https://github.com/advisories/GHSA-775g-4xr8-78h8): Spring Framework Denial of Service via Integer Overflow in SpEL Expressions\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.springframework:spring-expression:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-expression to a release outside the affected range <= 5.3.39 (no first patched version is listed for this release line)",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2026-41849](https://github.com/advisories/GHSA-775g-4xr8-78h8): Spring Framework Denial of Service via Integer Overflow in SpEL Expressions\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.springframework:spring-expression:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-expression to a release outside the affected range <= 5.3.39 (no first patched version is listed for this release line)"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-41850",
+      "title": "Spring Framework Algorithmic Denial of Service via SpEL Expressions",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2026-41850](https://github.com/advisories/GHSA-r5w3-xv2f-j59q): Spring Framework Algorithmic Denial of Service via SpEL Expressions\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.springframework:spring-expression:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-expression to a release outside the affected range <= 5.3.39 (no first patched version is listed for this release line)",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2026-41850](https://github.com/advisories/GHSA-r5w3-xv2f-j59q): Spring Framework Algorithmic Denial of Service via SpEL Expressions\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.springframework:spring-expression:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-expression to a release outside the affected range <= 5.3.39 (no first patched version is listed for this release line)"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-42498",
+      "title": "Apache Tomcat - WebSocket authentication header exposure",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2026-42498](https://github.com/advisories/GHSA-fv25-8xcx-gqjc): Apache Tomcat - WebSocket authentication header exposure\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.118 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2026-42498](https://github.com/advisories/GHSA-fv25-8xcx-gqjc): Apache Tomcat - WebSocket authentication header exposure\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.118 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-43513",
+      "title": "Apache Tomcat: LockOutRealm treats user names as case-sensitive",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2026-43513](https://github.com/advisories/GHSA-5mp6-jrq3-r938): Apache Tomcat: LockOutRealm treats user names as case-sensitive\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.118 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2026-43513](https://github.com/advisories/GHSA-5mp6-jrq3-r938): Apache Tomcat: LockOutRealm treats user names as case-sensitive\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.118 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-53404",
+      "title": "Apache Tomcat's rewrite valve has an Always-Incorrect Control Flow Implementation vulnerability",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2026-53404](https://github.com/advisories/GHSA-h792-v28v-ppgr): Apache Tomcat's rewrite valve has an Always-Incorrect Control Flow Implementation vulnerability\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.119 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2026-53404](https://github.com/advisories/GHSA-h792-v28v-ppgr): Apache Tomcat's rewrite valve has an Always-Incorrect Control Flow Implementation vulnerability\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.119 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-54512",
+      "title": "jackson-databind has a PolymorphicTypeValidator bypass via generic type parameters that allows arbitrary class instantiation",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2026-54512](https://github.com/advisories/GHSA-j3rv-43j4-c7qm): jackson-databind has a PolymorphicTypeValidator bypass via generic type parameters that allows arbitrary class instantiation\n\nSeverity: HIGH\n\nAffected dependencies:\n  - com.fasterxml.jackson.core:jackson-databind:2.13.5 (transitive via org.springframework.boot:spring-boot-starter-json declared at pom.xml:76)\n\nRecommended fix:\n  - Upgrade com.fasterxml.jackson.core:jackson-databind to 2.18.8 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:76"
+        ],
+        "explanation": "[CVE-2026-54512](https://github.com/advisories/GHSA-j3rv-43j4-c7qm): jackson-databind has a PolymorphicTypeValidator bypass via generic type parameters that allows arbitrary class instantiation\n\nSeverity: HIGH\n\nAffected dependencies:\n  - com.fasterxml.jackson.core:jackson-databind:2.13.5 (transitive via org.springframework.boot:spring-boot-starter-json declared at pom.xml:76)\n\nRecommended fix:\n  - Upgrade com.fasterxml.jackson.core:jackson-databind to 2.18.8 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-54513",
+      "title": "jackson-databind has an array subtype allowlist bypass in BasicPolymorphicTypeValidator (allowIfSubTypeIsArray)",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2026-54513](https://github.com/advisories/GHSA-rmj7-2vxq-3g9f): jackson-databind has an array subtype allowlist bypass in BasicPolymorphicTypeValidator (allowIfSubTypeIsArray)\n\nSeverity: HIGH\n\nAffected dependencies:\n  - com.fasterxml.jackson.core:jackson-databind:2.13.5 (transitive via org.springframework.boot:spring-boot-starter-json declared at pom.xml:76)\n\nRecommended fix:\n  - Upgrade com.fasterxml.jackson.core:jackson-databind to 2.18.8 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:76"
+        ],
+        "explanation": "[CVE-2026-54513](https://github.com/advisories/GHSA-rmj7-2vxq-3g9f): jackson-databind has an array subtype allowlist bypass in BasicPolymorphicTypeValidator (allowIfSubTypeIsArray)\n\nSeverity: HIGH\n\nAffected dependencies:\n  - com.fasterxml.jackson.core:jackson-databind:2.13.5 (transitive via org.springframework.boot:spring-boot-starter-json declared at pom.xml:76)\n\nRecommended fix:\n  - Upgrade com.fasterxml.jackson.core:jackson-databind to 2.18.8 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-55957",
+      "title": "Apache Tomcat has a Missing Critical Step in Authentication vulnerability",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2026-55957](https://github.com/advisories/GHSA-7895-gffq-w6jq): Apache Tomcat has a Missing Critical Step in Authentication vulnerability\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.101 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2026-55957](https://github.com/advisories/GHSA-7895-gffq-w6jq): Apache Tomcat has a Missing Critical Step in Authentication vulnerability\n\nSeverity: HIGH\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.101 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-68494",
+      "title": "jackson-core: Async parser maxNumberLength bypass via chunked digit accumulation (incomplete fix for GHSA-72hv-8253-57qq)",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2026-68494](https://github.com/advisories/GHSA-r7wm-3cxj-wff9): jackson-core: Async parser maxNumberLength bypass via chunked digit accumulation (incomplete fix for GHSA-72hv-8253-57qq)\n\nSeverity: HIGH\n\nAffected dependencies:\n  - com.fasterxml.jackson.core:jackson-core:2.13.5 (transitive via org.springframework.boot:spring-boot-starter-json declared at pom.xml:76)\n\nRecommended fix:\n  - Upgrade com.fasterxml.jackson.core:jackson-core to 2.18.8 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:76"
+        ],
+        "explanation": "[CVE-2026-68494](https://github.com/advisories/GHSA-r7wm-3cxj-wff9): jackson-core: Async parser maxNumberLength bypass via chunked digit accumulation (incomplete fix for GHSA-72hv-8253-57qq)\n\nSeverity: HIGH\n\nAffected dependencies:\n  - com.fasterxml.jackson.core:jackson-core:2.13.5 (transitive via org.springframework.boot:spring-boot-starter-json declared at pom.xml:76)\n\nRecommended fix:\n  - Upgrade com.fasterxml.jackson.core:jackson-core to 2.18.8 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-89425",
+      "title": "jackson-core: UTF8DataInputJsonParser._reportInvalidToken() missing maxErrorTokenLength limit -> unbounded StringBuilder growth (DoS)",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2026-89425](https://github.com/advisories/GHSA-7hhh-6rmp-j9qf): jackson-core: UTF8DataInputJsonParser._reportInvalidToken() missing maxErrorTokenLength limit -> unbounded StringBuilder growth (DoS)\n\nSeverity: HIGH\n\nAffected dependencies:\n  - com.fasterxml.jackson.core:jackson-core:2.13.5 (transitive via org.springframework.boot:spring-boot-starter-json declared at pom.xml:76)\n\nRecommended fix:\n  - Upgrade com.fasterxml.jackson.core:jackson-core to 2.18.11 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:76"
+        ],
+        "explanation": "[CVE-2026-89425](https://github.com/advisories/GHSA-7hhh-6rmp-j9qf): jackson-core: UTF8DataInputJsonParser._reportInvalidToken() missing maxErrorTokenLength limit -> unbounded StringBuilder growth (DoS)\n\nSeverity: HIGH\n\nAffected dependencies:\n  - com.fasterxml.jackson.core:jackson-core:2.13.5 (transitive via org.springframework.boot:spring-boot-starter-json declared at pom.xml:76)\n\nRecommended fix:\n  - Upgrade com.fasterxml.jackson.core:jackson-core to 2.18.11 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-91776",
+      "title": "jackson-databind retains every unknown raw type ID ",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2026-91776](https://github.com/advisories/GHSA-wv8q-qhhj-9h54): jackson-databind retains every unknown raw type ID \n\nSeverity: HIGH\n\nAffected dependencies:\n  - com.fasterxml.jackson.core:jackson-databind:2.13.5 (transitive via org.springframework.boot:spring-boot-starter-json declared at pom.xml:76)\n\nRecommended fix:\n  - Upgrade com.fasterxml.jackson.core:jackson-databind to 2.18.11 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:76"
+        ],
+        "explanation": "[CVE-2026-91776](https://github.com/advisories/GHSA-wv8q-qhhj-9h54): jackson-databind retains every unknown raw type ID \n\nSeverity: HIGH\n\nAffected dependencies:\n  - com.fasterxml.jackson.core:jackson-databind:2.13.5 (transitive via org.springframework.boot:spring-boot-starter-json declared at pom.xml:76)\n\nRecommended fix:\n  - Upgrade com.fasterxml.jackson.core:jackson-databind to 2.18.11 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-91777",
+      "title": "jackson-databind quadratic forward-reference completion ",
+      "category": "CVE",
+      "severity": "mandatory",
+      "description": "[CVE-2026-91777](https://github.com/advisories/GHSA-cxp5-3px4-pw24): jackson-databind quadratic forward-reference completion \n\nSeverity: HIGH\n\nAffected dependencies:\n  - com.fasterxml.jackson.core:jackson-databind:2.13.5 (transitive via org.springframework.boot:spring-boot-starter-json declared at pom.xml:76)\n\nRecommended fix:\n  - Upgrade com.fasterxml.jackson.core:jackson-databind to 2.18.11 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:76"
+        ],
+        "explanation": "[CVE-2026-91777](https://github.com/advisories/GHSA-cxp5-3px4-pw24): jackson-databind quadratic forward-reference completion \n\nSeverity: HIGH\n\nAffected dependencies:\n  - com.fasterxml.jackson.core:jackson-databind:2.13.5 (transitive via org.springframework.boot:spring-boot-starter-json declared at pom.xml:76)\n\nRecommended fix:\n  - Upgrade com.fasterxml.jackson.core:jackson-databind to 2.18.11 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2022-38749",
+      "title": "snakeYAML before 1.31 vulnerable to Denial of Service due to Out-of-bounds Write",
+      "category": "CVE",
+      "severity": "optional",
+      "description": "[CVE-2022-38749](https://github.com/advisories/GHSA-c4r9-r8fh-9vj2): snakeYAML before 1.31 vulnerable to Denial of Service due to Out-of-bounds Write\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.yaml:snakeyaml:1.30 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.yaml:snakeyaml to 1.31 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2022-38749](https://github.com/advisories/GHSA-c4r9-r8fh-9vj2): snakeYAML before 1.31 vulnerable to Denial of Service due to Out-of-bounds Write\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.yaml:snakeyaml:1.30 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.yaml:snakeyaml to 1.31 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2022-38750",
+      "title": "snakeYAML before 1.31 vulnerable to Denial of Service due to Out-of-bounds Write",
+      "category": "CVE",
+      "severity": "optional",
+      "description": "[CVE-2022-38750](https://github.com/advisories/GHSA-hhhw-99gj-p3c3): snakeYAML before 1.31 vulnerable to Denial of Service due to Out-of-bounds Write\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.yaml:snakeyaml:1.30 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.yaml:snakeyaml to 1.31 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2022-38750](https://github.com/advisories/GHSA-hhhw-99gj-p3c3): snakeYAML before 1.31 vulnerable to Denial of Service due to Out-of-bounds Write\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.yaml:snakeyaml:1.30 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.yaml:snakeyaml to 1.31 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2022-38751",
+      "title": "snakeYAML before 1.31 vulnerable to Denial of Service due to Out-of-bounds Write",
+      "category": "CVE",
+      "severity": "optional",
+      "description": "[CVE-2022-38751](https://github.com/advisories/GHSA-98wm-3w3q-mw94): snakeYAML before 1.31 vulnerable to Denial of Service due to Out-of-bounds Write\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.yaml:snakeyaml:1.30 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.yaml:snakeyaml to 1.31 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2022-38751](https://github.com/advisories/GHSA-98wm-3w3q-mw94): snakeYAML before 1.31 vulnerable to Denial of Service due to Out-of-bounds Write\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.yaml:snakeyaml:1.30 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.yaml:snakeyaml to 1.31 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2022-38752",
+      "title": "snakeYAML before 1.32 vulnerable to Denial of Service due to Out-of-bounds Write",
+      "category": "CVE",
+      "severity": "optional",
+      "description": "[CVE-2022-38752](https://github.com/advisories/GHSA-9w3m-gqgf-c4p9): snakeYAML before 1.32 vulnerable to Denial of Service due to Out-of-bounds Write\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.yaml:snakeyaml:1.30 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.yaml:snakeyaml to 1.32 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2022-38752](https://github.com/advisories/GHSA-9w3m-gqgf-c4p9): snakeYAML before 1.32 vulnerable to Denial of Service due to Out-of-bounds Write\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.yaml:snakeyaml:1.30 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.yaml:snakeyaml to 1.32 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2022-41854",
+      "title": "Snakeyaml vulnerable to Stack overflow leading to denial of service",
+      "category": "CVE",
+      "severity": "optional",
+      "description": "[CVE-2022-41854](https://github.com/advisories/GHSA-w37g-rhq8-7m4j): Snakeyaml vulnerable to Stack overflow leading to denial of service\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.yaml:snakeyaml:1.30 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.yaml:snakeyaml to 1.32 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2022-41854](https://github.com/advisories/GHSA-w37g-rhq8-7m4j): Snakeyaml vulnerable to Stack overflow leading to denial of service\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.yaml:snakeyaml:1.30 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.yaml:snakeyaml to 1.32 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2023-51074",
+      "title": "json-path Out-of-bounds Write vulnerability",
+      "category": "CVE",
+      "severity": "optional",
+      "description": "[CVE-2023-51074](https://github.com/advisories/GHSA-pfh2-hfmq-phg5): json-path Out-of-bounds Write vulnerability\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - com.jayway.jsonpath:json-path:2.7.0 (transitive via org.springframework.boot:spring-boot-starter-test declared at pom.xml:82)\n\nRecommended fix:\n  - Upgrade com.jayway.jsonpath:json-path to 2.9.0 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:82"
+        ],
+        "explanation": "[CVE-2023-51074](https://github.com/advisories/GHSA-pfh2-hfmq-phg5): json-path Out-of-bounds Write vulnerability\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - com.jayway.jsonpath:json-path:2.7.0 (transitive via org.springframework.boot:spring-boot-starter-test declared at pom.xml:82)\n\nRecommended fix:\n  - Upgrade com.jayway.jsonpath:json-path to 2.9.0 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2024-12798",
+      "title": "QOS.CH logback-core Expression Language Injection vulnerability",
+      "category": "CVE",
+      "severity": "optional",
+      "description": "[CVE-2024-12798](https://github.com/advisories/GHSA-pr98-23f8-jwxv): QOS.CH logback-core Expression Language Injection vulnerability\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - ch.qos.logback:logback-core:1.2.12 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade ch.qos.logback:logback-core to 1.3.15 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2024-12798](https://github.com/advisories/GHSA-pr98-23f8-jwxv): QOS.CH logback-core Expression Language Injection vulnerability\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - ch.qos.logback:logback-core:1.2.12 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade ch.qos.logback:logback-core to 1.3.15 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2024-23672",
+      "title": "Denial of Service via incomplete cleanup vulnerability in Apache Tomcat",
+      "category": "CVE",
+      "severity": "optional",
+      "description": "[CVE-2024-23672](https://github.com/advisories/GHSA-v682-8vv8-vpwr): Denial of Service via incomplete cleanup vulnerability in Apache Tomcat\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-websocket:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-websocket to 9.0.86 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2024-23672](https://github.com/advisories/GHSA-v682-8vv8-vpwr): Denial of Service via incomplete cleanup vulnerability in Apache Tomcat\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-websocket:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-websocket to 9.0.86 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2024-24549",
+      "title": "Apache Tomcat Denial of Service due to improper input validation vulnerability for HTTP/2 requests",
+      "category": "CVE",
+      "severity": "optional",
+      "description": "[CVE-2024-24549](https://github.com/advisories/GHSA-7w75-32cg-r6g2): Apache Tomcat Denial of Service due to improper input validation vulnerability for HTTP/2 requests\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.86 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2024-24549](https://github.com/advisories/GHSA-7w75-32cg-r6g2): Apache Tomcat Denial of Service due to improper input validation vulnerability for HTTP/2 requests\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.86 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2024-38808",
+      "title": "Spring Framework vulnerable to Denial of Service",
+      "category": "CVE",
+      "severity": "optional",
+      "description": "[CVE-2024-38808](https://github.com/advisories/GHSA-9cmq-m9j5-mvww): Spring Framework vulnerable to Denial of Service\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.springframework:spring-expression:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-expression to 5.3.39 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2024-38808](https://github.com/advisories/GHSA-9cmq-m9j5-mvww): Spring Framework vulnerable to Denial of Service\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.springframework:spring-expression:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-expression to 5.3.39 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2024-38809",
+      "title": "Spring Framework DoS via conditional HTTP request",
+      "category": "CVE",
+      "severity": "optional",
+      "description": "[CVE-2024-38809](https://github.com/advisories/GHSA-2rmj-mq67-h97g): Spring Framework DoS via conditional HTTP request\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.springframework:spring-web:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-web to 5.3.38 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2024-38809](https://github.com/advisories/GHSA-2rmj-mq67-h97g): Spring Framework DoS via conditional HTTP request\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.springframework:spring-web:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-web to 5.3.38 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2024-38820",
+      "title": "Spring Framework DataBinder Case Sensitive Match Exception",
+      "category": "CVE",
+      "severity": "optional",
+      "description": "[CVE-2024-38820](https://github.com/advisories/GHSA-4gc7-5j7h-4qph): Spring Framework DataBinder Case Sensitive Match Exception\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.springframework:spring-context:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n  - org.springframework:spring-web:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-context to a release outside the affected range <= 5.3.40 (no first patched version is listed for this release line)\n  - Upgrade org.springframework:spring-web to a release outside the affected range <= 5.3.40 (no first patched version is listed for this release line)",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2024-38820](https://github.com/advisories/GHSA-4gc7-5j7h-4qph): Spring Framework DataBinder Case Sensitive Match Exception\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.springframework:spring-context:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n  - org.springframework:spring-web:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-context to a release outside the affected range <= 5.3.40 (no first patched version is listed for this release line)\n  - Upgrade org.springframework:spring-web to a release outside the affected range <= 5.3.40 (no first patched version is listed for this release line)"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2024-38827",
+      "title": "Spring Framework has Authorization Bypass for Case Sensitive Comparisons",
+      "category": "CVE",
+      "severity": "optional",
+      "description": "[CVE-2024-38827](https://github.com/advisories/GHSA-q3v6-hm2v-pw99): Spring Framework has Authorization Bypass for Case Sensitive Comparisons\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.springframework.security:spring-security-core:5.7.11 (transitive via org.springframework.boot:spring-boot-starter-security declared at pom.xml:63)\n\nRecommended fix:\n  - Upgrade org.springframework.security:spring-security-core to 5.7.14 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:63"
+        ],
+        "explanation": "[CVE-2024-38827](https://github.com/advisories/GHSA-q3v6-hm2v-pw99): Spring Framework has Authorization Bypass for Case Sensitive Comparisons\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.springframework.security:spring-security-core:5.7.11 (transitive via org.springframework.boot:spring-boot-starter-security declared at pom.xml:63)\n\nRecommended fix:\n  - Upgrade org.springframework.security:spring-security-core to 5.7.14 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2024-38828",
+      "title": "Spring MVC controller vulnerable to a DoS attack",
+      "category": "CVE",
+      "severity": "optional",
+      "description": "[CVE-2024-38828](https://github.com/advisories/GHSA-w3c8-7r8f-9jp8): Spring MVC controller vulnerable to a DoS attack\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.springframework:spring-webmvc:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-webmvc to 5.3.42 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2024-38828](https://github.com/advisories/GHSA-w3c8-7r8f-9jp8): Spring MVC controller vulnerable to a DoS attack\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.springframework:spring-webmvc:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-webmvc to 5.3.42 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2025-11226",
+      "title": "QOS.CH logback-core is vulnerable to Arbitrary Code Execution through file processing",
+      "category": "CVE",
+      "severity": "optional",
+      "description": "[CVE-2025-11226](https://github.com/advisories/GHSA-25qh-j22f-pwp8): QOS.CH logback-core is vulnerable to Arbitrary Code Execution through file processing\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - ch.qos.logback:logback-core:1.2.12 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade ch.qos.logback:logback-core to 1.3.16 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2025-11226](https://github.com/advisories/GHSA-25qh-j22f-pwp8): QOS.CH logback-core is vulnerable to Arbitrary Code Execution through file processing\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - ch.qos.logback:logback-core:1.2.12 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade ch.qos.logback:logback-core to 1.3.16 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2025-31650",
+      "title": "Apache Tomcat Denial of Service via invalid HTTP priority header",
+      "category": "CVE",
+      "severity": "optional",
+      "description": "[CVE-2025-31650](https://github.com/advisories/GHSA-3p2h-wqq4-wf4h): Apache Tomcat Denial of Service via invalid HTTP priority header\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.104 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2025-31650](https://github.com/advisories/GHSA-3p2h-wqq4-wf4h): Apache Tomcat Denial of Service via invalid HTTP priority header\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.104 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2025-41242",
+      "title": "Spring Framework MVC Applications Path Traversal Vulnerability",
+      "category": "CVE",
+      "severity": "optional",
+      "description": "[CVE-2025-41242](https://github.com/advisories/GHSA-r936-gwx5-v52f): Spring Framework MVC Applications Path Traversal Vulnerability\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.springframework:spring-webmvc:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-webmvc to a release outside the affected range >= 5.3.0, <= 5.3.43 (no first patched version is listed for this release line)",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2025-41242](https://github.com/advisories/GHSA-r936-gwx5-v52f): Spring Framework MVC Applications Path Traversal Vulnerability\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.springframework:spring-webmvc:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-webmvc to a release outside the affected range >= 5.3.0, <= 5.3.43 (no first patched version is listed for this release line)"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2025-49124",
+      "title": "Apache Tomcat installer for Windows has an untrusted search path vulnerability",
+      "category": "CVE",
+      "severity": "optional",
+      "description": "[CVE-2025-49124](https://github.com/advisories/GHSA-42wg-hm62-jcwg): Apache Tomcat installer for Windows has an untrusted search path vulnerability\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.106 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2025-49124](https://github.com/advisories/GHSA-42wg-hm62-jcwg): Apache Tomcat installer for Windows has an untrusted search path vulnerability\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.106 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2025-49125",
+      "title": "Apache Tomcat - Security constraint bypass for pre/post-resources",
+      "category": "CVE",
+      "severity": "optional",
+      "description": "[CVE-2025-49125](https://github.com/advisories/GHSA-wc4r-xq3c-5cf3): Apache Tomcat - Security constraint bypass for pre/post-resources\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.106 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2025-49125](https://github.com/advisories/GHSA-wc4r-xq3c-5cf3): Apache Tomcat - Security constraint bypass for pre/post-resources\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.106 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2025-52434",
+      "title": "Apache Tomcat is vulnerable to resource exhaustion when using the APR/Native connector",
+      "category": "CVE",
+      "severity": "optional",
+      "description": "[CVE-2025-52434](https://github.com/advisories/GHSA-4j3c-42xv-3f84): Apache Tomcat is vulnerable to resource exhaustion when using the APR/Native connector\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.107 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2025-52434](https://github.com/advisories/GHSA-4j3c-42xv-3f84): Apache Tomcat is vulnerable to resource exhaustion when using the APR/Native connector\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.107 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2025-55668",
+      "title": "Apache Tomcat Session Fixation vulnerability",
+      "category": "CVE",
+      "severity": "optional",
+      "description": "[CVE-2025-55668](https://github.com/advisories/GHSA-23hv-mwm6-g8jf): Apache Tomcat Session Fixation vulnerability\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.106 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2025-55668](https://github.com/advisories/GHSA-23hv-mwm6-g8jf): Apache Tomcat Session Fixation vulnerability\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.106 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2025-66614",
+      "title": "Apache Tomcat - Client certificate verification bypass",
+      "category": "CVE",
+      "severity": "optional",
+      "description": "[CVE-2025-66614](https://github.com/advisories/GHSA-fpj8-gq4v-p354): Apache Tomcat - Client certificate verification bypass\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.113 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2025-66614](https://github.com/advisories/GHSA-fpj8-gq4v-p354): Apache Tomcat - Client certificate verification bypass\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.113 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-19032",
+      "title": "jackson-databind: Path Deserialization Missing Scheme Allowlist for FileSystemProvider Resolution",
+      "category": "CVE",
+      "severity": "optional",
+      "description": "[CVE-2026-19032](https://github.com/advisories/GHSA-wjgm-6hv5-3cvf): jackson-databind: Path Deserialization Missing Scheme Allowlist for FileSystemProvider Resolution\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - com.fasterxml.jackson.core:jackson-databind:2.13.5 (transitive via org.springframework.boot:spring-boot-starter-json declared at pom.xml:76)\n\nRecommended fix:\n  - Upgrade com.fasterxml.jackson.core:jackson-databind to 2.18.10 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:76"
+        ],
+        "explanation": "[CVE-2026-19032](https://github.com/advisories/GHSA-wjgm-6hv5-3cvf): jackson-databind: Path Deserialization Missing Scheme Allowlist for FileSystemProvider Resolution\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - com.fasterxml.jackson.core:jackson-databind:2.13.5 (transitive via org.springframework.boot:spring-boot-starter-json declared at pom.xml:76)\n\nRecommended fix:\n  - Upgrade com.fasterxml.jackson.core:jackson-databind to 2.18.10 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-22737",
+      "title": "Spring Framework Improper Path Limitation with Script View Templates",
+      "category": "CVE",
+      "severity": "optional",
+      "description": "[CVE-2026-22737](https://github.com/advisories/GHSA-4773-3jfm-qmx3): Spring Framework Improper Path Limitation with Script View Templates\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.springframework:spring-webmvc:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-webmvc to a release outside the affected range >= 5.3.0, <= 5.3.39 (no first patched version is listed for this release line)",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2026-22737](https://github.com/advisories/GHSA-4773-3jfm-qmx3): Spring Framework Improper Path Limitation with Script View Templates\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.springframework:spring-webmvc:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-webmvc to a release outside the affected range >= 5.3.0, <= 5.3.39 (no first patched version is listed for this release line)"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-22745",
+      "title": "Spring MVC and WebFlux applications are vulnerable to Denial of Service attacks when resolving static resources",
+      "category": "CVE",
+      "severity": "optional",
+      "description": "[CVE-2026-22745](https://github.com/advisories/GHSA-6p4f-wcwh-5vvm): Spring MVC and WebFlux applications are vulnerable to Denial of Service attacks when resolving static resources\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.springframework:spring-webmvc:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-webmvc to a release outside the affected range <= 5.3.47 (no first patched version is listed for this release line)",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2026-22745](https://github.com/advisories/GHSA-6p4f-wcwh-5vvm): Spring MVC and WebFlux applications are vulnerable to Denial of Service attacks when resolving static resources\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.springframework:spring-webmvc:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-webmvc to a release outside the affected range <= 5.3.47 (no first patched version is listed for this release line)"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-25854",
+      "title": "Apache Tomcat has an Open Redirect vulnerability",
+      "category": "CVE",
+      "severity": "optional",
+      "description": "[CVE-2026-25854](https://github.com/advisories/GHSA-9m3c-qcxr-9x87): Apache Tomcat has an Open Redirect vulnerability\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.116 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2026-25854](https://github.com/advisories/GHSA-9m3c-qcxr-9x87): Apache Tomcat has an Open Redirect vulnerability\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.116 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-41001",
+      "title": "Spring Boot: Predictable Temp Directory in Artemis Auto-configuration",
+      "category": "CVE",
+      "severity": "optional",
+      "description": "[CVE-2026-41001](https://github.com/advisories/GHSA-ggg2-9786-hwc8): Spring Boot: Predictable Temp Directory in Artemis Auto-configuration\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.springframework.boot:spring-boot-autoconfigure:2.7.18 (transitive via org.springframework.boot:spring-boot-devtools declared at pom.xml:96)\n\nRecommended fix:\n  - Upgrade org.springframework.boot:spring-boot-autoconfigure to a release outside the affected range >= 2.7.0, <= 2.7.33 (no first patched version is listed for this release line)",
+      "evidence": {
+        "files": [
+          "pom.xml:96"
+        ],
+        "explanation": "[CVE-2026-41001](https://github.com/advisories/GHSA-ggg2-9786-hwc8): Spring Boot: Predictable Temp Directory in Artemis Auto-configuration\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.springframework.boot:spring-boot-autoconfigure:2.7.18 (transitive via org.springframework.boot:spring-boot-devtools declared at pom.xml:96)\n\nRecommended fix:\n  - Upgrade org.springframework.boot:spring-boot-autoconfigure to a release outside the affected range >= 2.7.0, <= 2.7.33 (no first patched version is listed for this release line)"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-41706",
+      "title": "Spring Security: Open Redirect via Unvalidated Post-Login Redirect URL Stored in CookieRequestCache",
+      "category": "CVE",
+      "severity": "optional",
+      "description": "[CVE-2026-41706](https://github.com/advisories/GHSA-x2r2-rvhq-2mqv): Spring Security: Open Redirect via Unvalidated Post-Login Redirect URL Stored in CookieRequestCache\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.springframework.security:spring-security-web:5.7.11 (transitive via org.springframework.boot:spring-boot-starter-security declared at pom.xml:63)\n\nRecommended fix:\n  - Upgrade org.springframework.security:spring-security-web to a release outside the affected range <= 5.7.23 (no first patched version is listed for this release line)",
+      "evidence": {
+        "files": [
+          "pom.xml:63"
+        ],
+        "explanation": "[CVE-2026-41706](https://github.com/advisories/GHSA-x2r2-rvhq-2mqv): Spring Security: Open Redirect via Unvalidated Post-Login Redirect URL Stored in CookieRequestCache\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.springframework.security:spring-security-web:5.7.11 (transitive via org.springframework.boot:spring-boot-starter-security declared at pom.xml:63)\n\nRecommended fix:\n  - Upgrade org.springframework.security:spring-security-web to a release outside the affected range <= 5.7.23 (no first patched version is listed for this release line)"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-41711",
+      "title": "Spring Data Commons: StackOverflowException when parsing Sort parameters (DoS)",
+      "category": "CVE",
+      "severity": "optional",
+      "description": "[CVE-2026-41711](https://github.com/advisories/GHSA-5vpf-xvv7-c8vh): Spring Data Commons: StackOverflowException when parsing Sort parameters (DoS)\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.springframework.data:spring-data-commons:2.7.18 (transitive via org.springframework.boot:spring-boot-starter-data-jpa declared at pom.xml:44)\n\nRecommended fix:\n  - Upgrade org.springframework.data:spring-data-commons to a release outside the affected range <= 2.7.19 (no first patched version is listed for this release line)",
+      "evidence": {
+        "files": [
+          "pom.xml:44"
+        ],
+        "explanation": "[CVE-2026-41711](https://github.com/advisories/GHSA-5vpf-xvv7-c8vh): Spring Data Commons: StackOverflowException when parsing Sort parameters (DoS)\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.springframework.data:spring-data-commons:2.7.18 (transitive via org.springframework.boot:spring-boot-starter-data-jpa declared at pom.xml:44)\n\nRecommended fix:\n  - Upgrade org.springframework.data:spring-data-commons to a release outside the affected range <= 2.7.19 (no first patched version is listed for this release line)"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-41721",
+      "title": "Spring Data Commons: Denial of Service via excessive memory allocation in projection binding",
+      "category": "CVE",
+      "severity": "optional",
+      "description": "[CVE-2026-41721](https://github.com/advisories/GHSA-5m4m-73w9-8433): Spring Data Commons: Denial of Service via excessive memory allocation in projection binding\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.springframework.data:spring-data-commons:2.7.18 (transitive via org.springframework.boot:spring-boot-starter-data-jpa declared at pom.xml:44)\n\nRecommended fix:\n  - Upgrade org.springframework.data:spring-data-commons to a release outside the affected range <= 2.7.19 (no first patched version is listed for this release line)",
+      "evidence": {
+        "files": [
+          "pom.xml:44"
+        ],
+        "explanation": "[CVE-2026-41721](https://github.com/advisories/GHSA-5m4m-73w9-8433): Spring Data Commons: Denial of Service via excessive memory allocation in projection binding\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.springframework.data:spring-data-commons:2.7.18 (transitive via org.springframework.boot:spring-boot-starter-data-jpa declared at pom.xml:44)\n\nRecommended fix:\n  - Upgrade org.springframework.data:spring-data-commons to a release outside the affected range <= 2.7.19 (no first patched version is listed for this release line)"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-41841",
+      "title": "Spring Framework Information Disclosure via Static Resource Cache in Spring MVC and WebFlux",
+      "category": "CVE",
+      "severity": "optional",
+      "description": "[CVE-2026-41841](https://github.com/advisories/GHSA-mq64-j8f9-9gcj): Spring Framework Information Disclosure via Static Resource Cache in Spring MVC and WebFlux\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.springframework:spring-webmvc:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-webmvc to a release outside the affected range <= 5.3.39 (no first patched version is listed for this release line)",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2026-41841](https://github.com/advisories/GHSA-mq64-j8f9-9gcj): Spring Framework Information Disclosure via Static Resource Cache in Spring MVC and WebFlux\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.springframework:spring-webmvc:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-webmvc to a release outside the affected range <= 5.3.39 (no first patched version is listed for this release line)"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-41843",
+      "title": "Spring Framework Path Traversal via Versioned Static Resources in Spring MVC and WebFlux",
+      "category": "CVE",
+      "severity": "optional",
+      "description": "[CVE-2026-41843](https://github.com/advisories/GHSA-72pg-x5f8-j25j): Spring Framework Path Traversal via Versioned Static Resources in Spring MVC and WebFlux\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.springframework:spring-webmvc:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-webmvc to a release outside the affected range <= 5.3.39 (no first patched version is listed for this release line)",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2026-41843](https://github.com/advisories/GHSA-72pg-x5f8-j25j): Spring Framework Path Traversal via Versioned Static Resources in Spring MVC and WebFlux\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.springframework:spring-webmvc:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-webmvc to a release outside the affected range <= 5.3.39 (no first patched version is listed for this release line)"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-41844",
+      "title": "Spring Framework Open Redirect in Spring MVC and WebFlux",
+      "category": "CVE",
+      "severity": "optional",
+      "description": "[CVE-2026-41844](https://github.com/advisories/GHSA-h3qp-gqrc-q736): Spring Framework Open Redirect in Spring MVC and WebFlux\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.springframework:spring-webmvc:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-webmvc to a release outside the affected range <= 5.3.39 (no first patched version is listed for this release line)",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2026-41844](https://github.com/advisories/GHSA-h3qp-gqrc-q736): Spring Framework Open Redirect in Spring MVC and WebFlux\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.springframework:spring-webmvc:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-webmvc to a release outside the affected range <= 5.3.39 (no first patched version is listed for this release line)"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-41846",
+      "title": "Spring Framework Cross-site Scripting via JSP Form Tags",
+      "category": "CVE",
+      "severity": "optional",
+      "description": "[CVE-2026-41846](https://github.com/advisories/GHSA-957g-f97v-vppc): Spring Framework Cross-site Scripting via JSP Form Tags\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.springframework:spring-webmvc:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-webmvc to a release outside the affected range <= 5.3.39 (no first patched version is listed for this release line)",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2026-41846](https://github.com/advisories/GHSA-957g-f97v-vppc): Spring Framework Cross-site Scripting via JSP Form Tags\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.springframework:spring-webmvc:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-webmvc to a release outside the affected range <= 5.3.39 (no first patched version is listed for this release line)"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-41851",
+      "title": "Spring Framework Denial of Service via Unbounded Cache in SpEL",
+      "category": "CVE",
+      "severity": "optional",
+      "description": "[CVE-2026-41851](https://github.com/advisories/GHSA-wxpp-56q6-5pcg): Spring Framework Denial of Service via Unbounded Cache in SpEL\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.springframework:spring-expression:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-expression to a release outside the affected range <= 5.3.39 (no first patched version is listed for this release line)",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2026-41851](https://github.com/advisories/GHSA-wxpp-56q6-5pcg): Spring Framework Denial of Service via Unbounded Cache in SpEL\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.springframework:spring-expression:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-expression to a release outside the affected range <= 5.3.39 (no first patched version is listed for this release line)"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-41853",
+      "title": "Spring Framework Multipart Request Smuggling in Spring MVC and WebFlux",
+      "category": "CVE",
+      "severity": "optional",
+      "description": "[CVE-2026-41853](https://github.com/advisories/GHSA-cjpg-rgq5-fr37): Spring Framework Multipart Request Smuggling in Spring MVC and WebFlux\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.springframework:spring-webmvc:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-webmvc to a release outside the affected range <= 5.3.39 (no first patched version is listed for this release line)",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2026-41853](https://github.com/advisories/GHSA-cjpg-rgq5-fr37): Spring Framework Multipart Request Smuggling in Spring MVC and WebFlux\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.springframework:spring-webmvc:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-webmvc to a release outside the affected range <= 5.3.39 (no first patched version is listed for this release line)"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-47838",
+      "title": "Spring Security Vulnerable to Unauthorized User Impersonation when Using X.509 Client Certificates",
+      "category": "CVE",
+      "severity": "optional",
+      "description": "[CVE-2026-47838](https://github.com/advisories/GHSA-293q-567p-wmwq): Spring Security Vulnerable to Unauthorized User Impersonation when Using X.509 Client Certificates\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.springframework.security:spring-security-web:5.7.11 (transitive via org.springframework.boot:spring-boot-starter-security declared at pom.xml:63)\n\nRecommended fix:\n  - Upgrade org.springframework.security:spring-security-web to a release outside the affected range <= 5.7.14 (no first patched version is listed for this release line)",
+      "evidence": {
+        "files": [
+          "pom.xml:63"
+        ],
+        "explanation": "[CVE-2026-47838](https://github.com/advisories/GHSA-293q-567p-wmwq): Spring Security Vulnerable to Unauthorized User Impersonation when Using X.509 Client Certificates\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.springframework.security:spring-security-web:5.7.11 (transitive via org.springframework.boot:spring-boot-starter-security declared at pom.xml:63)\n\nRecommended fix:\n  - Upgrade org.springframework.security:spring-security-web to a release outside the affected range <= 5.7.14 (no first patched version is listed for this release line)"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-49844",
+      "title": "Apache Log4j API: Improper encoding of non-finite floating-point values during MapMessage JSON serialization",
+      "category": "CVE",
+      "severity": "optional",
+      "description": "[CVE-2026-49844](https://github.com/advisories/GHSA-qv9r-c865-cp47): Apache Log4j API: Improper encoding of non-finite floating-point values during MapMessage JSON serialization\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.apache.logging.log4j:log4j-api:2.17.2 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.logging.log4j:log4j-api to 2.25.5 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2026-49844](https://github.com/advisories/GHSA-qv9r-c865-cp47): Apache Log4j API: Improper encoding of non-finite floating-point values during MapMessage JSON serialization\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.apache.logging.log4j:log4j-api:2.17.2 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.logging.log4j:log4j-api to 2.25.5 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-50193",
+      "title": "jackson-databind: Deeply nested JsonNode throws StackOverflowError for toString()",
+      "category": "CVE",
+      "severity": "optional",
+      "description": "[CVE-2026-50193](https://github.com/advisories/GHSA-3wrr-7qpf-2prh): jackson-databind: Deeply nested JsonNode throws StackOverflowError for toString()\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - com.fasterxml.jackson.core:jackson-databind:2.13.5 (transitive via org.springframework.boot:spring-boot-starter-json declared at pom.xml:76)\n\nRecommended fix:\n  - Upgrade com.fasterxml.jackson.core:jackson-databind to 2.14.0 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:76"
+        ],
+        "explanation": "[CVE-2026-50193](https://github.com/advisories/GHSA-3wrr-7qpf-2prh): jackson-databind: Deeply nested JsonNode throws StackOverflowError for toString()\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - com.fasterxml.jackson.core:jackson-databind:2.13.5 (transitive via org.springframework.boot:spring-boot-starter-json declared at pom.xml:76)\n\nRecommended fix:\n  - Upgrade com.fasterxml.jackson.core:jackson-databind to 2.14.0 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-54514",
+      "title": "jackson-databind: InetSocketAddress deserialization triggers eager DNS resolution (SSRF)",
+      "category": "CVE",
+      "severity": "optional",
+      "description": "[CVE-2026-54514](https://github.com/advisories/GHSA-hgj6-7826-r7m5): jackson-databind: InetSocketAddress deserialization triggers eager DNS resolution (SSRF)\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - com.fasterxml.jackson.core:jackson-databind:2.13.5 (transitive via org.springframework.boot:spring-boot-starter-json declared at pom.xml:76)\n\nRecommended fix:\n  - Upgrade com.fasterxml.jackson.core:jackson-databind to 2.18.8 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:76"
+        ],
+        "explanation": "[CVE-2026-54514](https://github.com/advisories/GHSA-hgj6-7826-r7m5): jackson-databind: InetSocketAddress deserialization triggers eager DNS resolution (SSRF)\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - com.fasterxml.jackson.core:jackson-databind:2.13.5 (transitive via org.springframework.boot:spring-boot-starter-json declared at pom.xml:76)\n\nRecommended fix:\n  - Upgrade com.fasterxml.jackson.core:jackson-databind to 2.18.8 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-54515",
+      "title": "jackson-databind has case-insensitive deserialization bypasses per-property @JsonIgnoreProperties",
+      "category": "CVE",
+      "severity": "optional",
+      "description": "[CVE-2026-54515](https://github.com/advisories/GHSA-5jmj-h7xm-6q6v): jackson-databind has case-insensitive deserialization bypasses per-property @JsonIgnoreProperties\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - com.fasterxml.jackson.core:jackson-databind:2.13.5 (transitive via org.springframework.boot:spring-boot-starter-json declared at pom.xml:76)\n\nRecommended fix:\n  - Upgrade com.fasterxml.jackson.core:jackson-databind to 2.18.9 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:76"
+        ],
+        "explanation": "[CVE-2026-54515](https://github.com/advisories/GHSA-5jmj-h7xm-6q6v): jackson-databind has case-insensitive deserialization bypasses per-property @JsonIgnoreProperties\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - com.fasterxml.jackson.core:jackson-databind:2.13.5 (transitive via org.springframework.boot:spring-boot-starter-json declared at pom.xml:76)\n\nRecommended fix:\n  - Upgrade com.fasterxml.jackson.core:jackson-databind to 2.18.9 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-55956",
+      "title": "Apache Tomcat has an Improper Authorization vulnerability",
+      "category": "CVE",
+      "severity": "optional",
+      "description": "[CVE-2026-55956](https://github.com/advisories/GHSA-5v3h-fjv2-54fg): Apache Tomcat has an Improper Authorization vulnerability\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.119 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2026-55956](https://github.com/advisories/GHSA-5v3h-fjv2-54fg): Apache Tomcat has an Improper Authorization vulnerability\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.119 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-59281",
+      "title": "Spring Framework Cross-site Scripting via EscapedErrors",
+      "category": "CVE",
+      "severity": "optional",
+      "description": "[CVE-2026-59281](https://github.com/advisories/GHSA-549f-4rpc-3rw9): Spring Framework Cross-site Scripting via EscapedErrors\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.springframework:spring-web:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-web to a release outside the affected range >= 5.3.0, <= 5.3.39 (no first patched version is listed for this release line)",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2026-59281](https://github.com/advisories/GHSA-549f-4rpc-3rw9): Spring Framework Cross-site Scripting via EscapedErrors\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - org.springframework:spring-web:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-web to a release outside the affected range >= 5.3.0, <= 5.3.39 (no first patched version is listed for this release line)"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-59889",
+      "title": "jackson-databind: @JsonView bypassed for @JsonUnwrapped container properties on deserialization",
+      "category": "CVE",
+      "severity": "optional",
+      "description": "[CVE-2026-59889](https://github.com/advisories/GHSA-5gvw-p9qm-jgwh): jackson-databind: @JsonView bypassed for @JsonUnwrapped container properties on deserialization\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - com.fasterxml.jackson.core:jackson-databind:2.13.5 (transitive via org.springframework.boot:spring-boot-starter-json declared at pom.xml:76)\n\nRecommended fix:\n  - Upgrade com.fasterxml.jackson.core:jackson-databind to 2.18.9 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:76"
+        ],
+        "explanation": "[CVE-2026-59889](https://github.com/advisories/GHSA-5gvw-p9qm-jgwh): jackson-databind: @JsonView bypassed for @JsonUnwrapped container properties on deserialization\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - com.fasterxml.jackson.core:jackson-databind:2.13.5 (transitive via org.springframework.boot:spring-boot-starter-json declared at pom.xml:76)\n\nRecommended fix:\n  - Upgrade com.fasterxml.jackson.core:jackson-databind to 2.18.9 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-77310",
+      "title": "jackson-databind: Incomplete fix for CVE-2026-54514: eager DNS resolution (SSRF) still present in InetAddress deserialization",
+      "category": "CVE",
+      "severity": "optional",
+      "description": "[CVE-2026-77310](https://github.com/advisories/GHSA-vvgp-rfg2-7rr6): jackson-databind: Incomplete fix for CVE-2026-54514: eager DNS resolution (SSRF) still present in InetAddress deserialization\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - com.fasterxml.jackson.core:jackson-databind:2.13.5 (transitive via org.springframework.boot:spring-boot-starter-json declared at pom.xml:76)\n\nRecommended fix:\n  - Upgrade com.fasterxml.jackson.core:jackson-databind to 2.18.9 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:76"
+        ],
+        "explanation": "[CVE-2026-77310](https://github.com/advisories/GHSA-vvgp-rfg2-7rr6): jackson-databind: Incomplete fix for CVE-2026-54514: eager DNS resolution (SSRF) still present in InetAddress deserialization\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - com.fasterxml.jackson.core:jackson-databind:2.13.5 (transitive via org.springframework.boot:spring-boot-starter-json declared at pom.xml:76)\n\nRecommended fix:\n  - Upgrade com.fasterxml.jackson.core:jackson-databind to 2.18.9 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-83557",
+      "title": "jackson-databind: Comparable missing from DefaultBaseTypeLimitingValidator's unsafe base types (incomplete PolymorphicTypeValidator denylist)",
+      "category": "CVE",
+      "severity": "optional",
+      "description": "[CVE-2026-83557](https://github.com/advisories/GHSA-gx83-3vf8-gh7j): jackson-databind: Comparable missing from DefaultBaseTypeLimitingValidator's unsafe base types (incomplete PolymorphicTypeValidator denylist)\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - com.fasterxml.jackson.core:jackson-databind:2.13.5 (transitive via org.springframework.boot:spring-boot-starter-json declared at pom.xml:76)\n\nRecommended fix:\n  - Upgrade com.fasterxml.jackson.core:jackson-databind to 2.18.10 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:76"
+        ],
+        "explanation": "[CVE-2026-83557](https://github.com/advisories/GHSA-gx83-3vf8-gh7j): jackson-databind: Comparable missing from DefaultBaseTypeLimitingValidator's unsafe base types (incomplete PolymorphicTypeValidator denylist)\n\nSeverity: MEDIUM\n\nAffected dependencies:\n  - com.fasterxml.jackson.core:jackson-databind:2.13.5 (transitive via org.springframework.boot:spring-boot-starter-json declared at pom.xml:76)\n\nRecommended fix:\n  - Upgrade com.fasterxml.jackson.core:jackson-databind to 2.18.10 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2024-12801",
+      "title": "QOS.CH logback-core Server-Side Request Forgery vulnerability",
+      "category": "CVE",
+      "severity": "potential",
+      "description": "[CVE-2024-12801](https://github.com/advisories/GHSA-6v67-2wr5-gvf4): QOS.CH logback-core Server-Side Request Forgery vulnerability\n\nSeverity: LOW\n\nAffected dependencies:\n  - ch.qos.logback:logback-core:1.2.12 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade ch.qos.logback:logback-core to 1.3.15 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2024-12801](https://github.com/advisories/GHSA-6v67-2wr5-gvf4): QOS.CH logback-core Server-Side Request Forgery vulnerability\n\nSeverity: LOW\n\nAffected dependencies:\n  - ch.qos.logback:logback-core:1.2.12 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade ch.qos.logback:logback-core to 1.3.15 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2024-31573",
+      "title": "XMLUnit for Java has Insecure Defaults when Processing XSLT Stylesheets",
+      "category": "CVE",
+      "severity": "potential",
+      "description": "[CVE-2024-31573](https://github.com/advisories/GHSA-chfm-68vv-pvw5): XMLUnit for Java has Insecure Defaults when Processing XSLT Stylesheets\n\nSeverity: LOW\n\nAffected dependencies:\n  - org.xmlunit:xmlunit-core:2.9.1 (transitive via org.springframework.boot:spring-boot-starter-test declared at pom.xml:82)\n\nRecommended fix:\n  - Upgrade org.xmlunit:xmlunit-core to 2.10.0 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:82"
+        ],
+        "explanation": "[CVE-2024-31573](https://github.com/advisories/GHSA-chfm-68vv-pvw5): XMLUnit for Java has Insecure Defaults when Processing XSLT Stylesheets\n\nSeverity: LOW\n\nAffected dependencies:\n  - org.xmlunit:xmlunit-core:2.9.1 (transitive via org.springframework.boot:spring-boot-starter-test declared at pom.xml:82)\n\nRecommended fix:\n  - Upgrade org.xmlunit:xmlunit-core to 2.10.0 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2025-22233",
+      "title": "Spring Framework DataBinder Case Sensitive Match Exception",
+      "category": "CVE",
+      "severity": "potential",
+      "description": "[CVE-2025-22233](https://github.com/advisories/GHSA-4wp7-92pw-q264): Spring Framework DataBinder Case Sensitive Match Exception\n\nSeverity: LOW\n\nAffected dependencies:\n  - org.springframework:spring-context:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-context to a release outside the affected range <= 5.3.39 (no first patched version is listed for this release line)",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2025-22233](https://github.com/advisories/GHSA-4wp7-92pw-q264): Spring Framework DataBinder Case Sensitive Match Exception\n\nSeverity: LOW\n\nAffected dependencies:\n  - org.springframework:spring-context:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-context to a release outside the affected range <= 5.3.39 (no first patched version is listed for this release line)"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2025-31651",
+      "title": "Apache Tomcat Rewrite rule bypass",
+      "category": "CVE",
+      "severity": "potential",
+      "description": "[CVE-2025-31651](https://github.com/advisories/GHSA-ff77-26x5-69cr): Apache Tomcat Rewrite rule bypass\n\nSeverity: LOW\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.104 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2025-31651](https://github.com/advisories/GHSA-ff77-26x5-69cr): Apache Tomcat Rewrite rule bypass\n\nSeverity: LOW\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.104 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2025-46701",
+      "title": "Apache Tomcat - CGI security constraint bypass",
+      "category": "CVE",
+      "severity": "potential",
+      "description": "[CVE-2025-46701](https://github.com/advisories/GHSA-h2fw-rfh5-95r3): Apache Tomcat - CGI security constraint bypass\n\nSeverity: LOW\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.105 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2025-46701](https://github.com/advisories/GHSA-h2fw-rfh5-95r3): Apache Tomcat - CGI security constraint bypass\n\nSeverity: LOW\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.105 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2025-55754",
+      "title": "Apache Tomcat Vulnerable to Improper Neutralization of Escape, Meta, or Control Sequences",
+      "category": "CVE",
+      "severity": "potential",
+      "description": "[CVE-2025-55754](https://github.com/advisories/GHSA-vfww-5hm6-hx2j): Apache Tomcat Vulnerable to Improper Neutralization of Escape, Meta, or Control Sequences\n\nSeverity: LOW\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.109 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2025-55754](https://github.com/advisories/GHSA-vfww-5hm6-hx2j): Apache Tomcat Vulnerable to Improper Neutralization of Escape, Meta, or Control Sequences\n\nSeverity: LOW\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.109 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2025-61795",
+      "title": "Apache Tomcat Vulnerable to Improper Resource Shutdown or Release",
+      "category": "CVE",
+      "severity": "potential",
+      "description": "[CVE-2025-61795](https://github.com/advisories/GHSA-hgrr-935x-pq79): Apache Tomcat Vulnerable to Improper Resource Shutdown or Release\n\nSeverity: LOW\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.110 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2025-61795](https://github.com/advisories/GHSA-hgrr-935x-pq79): Apache Tomcat Vulnerable to Improper Resource Shutdown or Release\n\nSeverity: LOW\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.110 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-10532",
+      "title": "Logback vulnerable to Object Injection through HardenedObjectInputStream modules",
+      "category": "CVE",
+      "severity": "potential",
+      "description": "[CVE-2026-10532](https://github.com/advisories/GHSA-jhq6-gfmj-v8fx): Logback vulnerable to Object Injection through HardenedObjectInputStream modules\n\nSeverity: LOW\n\nAffected dependencies:\n  - ch.qos.logback:logback-core:1.2.12 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade ch.qos.logback:logback-core to 1.5.34 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2026-10532](https://github.com/advisories/GHSA-jhq6-gfmj-v8fx): Logback vulnerable to Object Injection through HardenedObjectInputStream modules\n\nSeverity: LOW\n\nAffected dependencies:\n  - ch.qos.logback:logback-core:1.2.12 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade ch.qos.logback:logback-core to 1.5.34 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-1225",
+      "title": "Logback allows an attacker to instantiate classes already present on the class path",
+      "category": "CVE",
+      "severity": "potential",
+      "description": "[CVE-2026-1225](https://github.com/advisories/GHSA-qqpg-mvqg-649v): Logback allows an attacker to instantiate classes already present on the class path\n\nSeverity: LOW\n\nAffected dependencies:\n  - ch.qos.logback:logback-core:1.2.12 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade ch.qos.logback:logback-core to 1.5.25 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2026-1225](https://github.com/advisories/GHSA-qqpg-mvqg-649v): Logback allows an attacker to instantiate classes already present on the class path\n\nSeverity: LOW\n\nAffected dependencies:\n  - ch.qos.logback:logback-core:1.2.12 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade ch.qos.logback:logback-core to 1.5.25 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-22735",
+      "title": "Spring MVC and WebFlux has Server Sent Event stream corruption",
+      "category": "CVE",
+      "severity": "potential",
+      "description": "[CVE-2026-22735](https://github.com/advisories/GHSA-6hcq-hmm3-jj3c): Spring MVC and WebFlux has Server Sent Event stream corruption\n\nSeverity: LOW\n\nAffected dependencies:\n  - org.springframework:spring-webmvc:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-webmvc to a release outside the affected range >= 5.3.0, <= 5.3.39 (no first patched version is listed for this release line)",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2026-22735](https://github.com/advisories/GHSA-6hcq-hmm3-jj3c): Spring MVC and WebFlux has Server Sent Event stream corruption\n\nSeverity: LOW\n\nAffected dependencies:\n  - org.springframework:spring-webmvc:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-webmvc to a release outside the affected range >= 5.3.0, <= 5.3.39 (no first patched version is listed for this release line)"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-22741",
+      "title": "Spring MVC and WebFlux applications are vulnerable to cache poisoning when resolving static resources.",
+      "category": "CVE",
+      "severity": "potential",
+      "description": "[CVE-2026-22741](https://github.com/advisories/GHSA-wg35-8jpf-2xv3): Spring MVC and WebFlux applications are vulnerable to cache poisoning when resolving static resources.\n\nSeverity: LOW\n\nAffected dependencies:\n  - org.springframework:spring-webmvc:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-webmvc to a release outside the affected range <= 5.3.47 (no first patched version is listed for this release line)",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2026-22741](https://github.com/advisories/GHSA-wg35-8jpf-2xv3): Spring MVC and WebFlux applications are vulnerable to cache poisoning when resolving static resources.\n\nSeverity: LOW\n\nAffected dependencies:\n  - org.springframework:spring-webmvc:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-webmvc to a release outside the affected range <= 5.3.47 (no first patched version is listed for this release line)"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-22746",
+      "title": "Spring Security Vulnerable to User Attribute Enumeration when Using DaoAuthenticationProvider",
+      "category": "CVE",
+      "severity": "potential",
+      "description": "[CVE-2026-22746](https://github.com/advisories/GHSA-vxf7-qj7q-83fh): Spring Security Vulnerable to User Attribute Enumeration when Using DaoAuthenticationProvider\n\nSeverity: LOW\n\nAffected dependencies:\n  - org.springframework.security:spring-security-core:5.7.11 (transitive via org.springframework.boot:spring-boot-starter-security declared at pom.xml:63)\n\nRecommended fix:\n  - Upgrade org.springframework.security:spring-security-core to a release outside the affected range >= 5.7.0, <= 5.7.22 (no first patched version is listed for this release line)",
+      "evidence": {
+        "files": [
+          "pom.xml:63"
+        ],
+        "explanation": "[CVE-2026-22746](https://github.com/advisories/GHSA-vxf7-qj7q-83fh): Spring Security Vulnerable to User Attribute Enumeration when Using DaoAuthenticationProvider\n\nSeverity: LOW\n\nAffected dependencies:\n  - org.springframework.security:spring-security-core:5.7.11 (transitive via org.springframework.boot:spring-boot-starter-security declared at pom.xml:63)\n\nRecommended fix:\n  - Upgrade org.springframework.security:spring-security-core to a release outside the affected range >= 5.7.0, <= 5.7.22 (no first patched version is listed for this release line)"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-41848",
+      "title": "Spring Framework Denial of Service via AntPathMatcher",
+      "category": "CVE",
+      "severity": "potential",
+      "description": "[CVE-2026-41848](https://github.com/advisories/GHSA-659m-px2c-25wj): Spring Framework Denial of Service via AntPathMatcher\n\nSeverity: LOW\n\nAffected dependencies:\n  - org.springframework:spring-core:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-test declared at pom.xml:82)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-core to a release outside the affected range <= 5.3.39 (no first patched version is listed for this release line)",
+      "evidence": {
+        "files": [
+          "pom.xml:82"
+        ],
+        "explanation": "[CVE-2026-41848](https://github.com/advisories/GHSA-659m-px2c-25wj): Spring Framework Denial of Service via AntPathMatcher\n\nSeverity: LOW\n\nAffected dependencies:\n  - org.springframework:spring-core:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-test declared at pom.xml:82)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-core to a release outside the affected range <= 5.3.39 (no first patched version is listed for this release line)"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-41852",
+      "title": "Spring Framework Arbitrary Method Invocation in SpEL Expressions",
+      "category": "CVE",
+      "severity": "potential",
+      "description": "[CVE-2026-41852](https://github.com/advisories/GHSA-9f52-rjqv-25qv): Spring Framework Arbitrary Method Invocation in SpEL Expressions\n\nSeverity: LOW\n\nAffected dependencies:\n  - org.springframework:spring-expression:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-expression to a release outside the affected range <= 5.3.39 (no first patched version is listed for this release line)",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2026-41852](https://github.com/advisories/GHSA-9f52-rjqv-25qv): Spring Framework Arbitrary Method Invocation in SpEL Expressions\n\nSeverity: LOW\n\nAffected dependencies:\n  - org.springframework:spring-expression:5.3.31 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.springframework:spring-expression to a release outside the affected range <= 5.3.39 (no first patched version is listed for this release line)"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-43514",
+      "title": "Apache Tomcat - AJP secret compared in non-constant time",
+      "category": "CVE",
+      "severity": "potential",
+      "description": "[CVE-2026-43514](https://github.com/advisories/GHSA-9m89-8frq-c98c): Apache Tomcat - AJP secret compared in non-constant time\n\nSeverity: LOW\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.118 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2026-43514](https://github.com/advisories/GHSA-9m89-8frq-c98c): Apache Tomcat - AJP secret compared in non-constant time\n\nSeverity: LOW\n\nAffected dependencies:\n  - org.apache.tomcat.embed:tomcat-embed-core:9.0.83 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade org.apache.tomcat.embed:tomcat-embed-core to 9.0.118 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CVE-2026-9828",
+      "title": "QOS.CH Sarl logback logback-core has a deserialization of untrusted data vulnerability",
+      "category": "CVE",
+      "severity": "potential",
+      "description": "[CVE-2026-9828](https://github.com/advisories/GHSA-p47f-322f-whfh): QOS.CH Sarl logback logback-core has a deserialization of untrusted data vulnerability\n\nSeverity: LOW\n\nAffected dependencies:\n  - ch.qos.logback:logback-core:1.2.12 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade ch.qos.logback:logback-core to 1.5.33 or a later non-vulnerable version",
+      "evidence": {
+        "files": [
+          "pom.xml:32"
+        ],
+        "explanation": "[CVE-2026-9828](https://github.com/advisories/GHSA-p47f-322f-whfh): QOS.CH Sarl logback logback-core has a deserialization of untrusted data vulnerability\n\nSeverity: LOW\n\nAffected dependencies:\n  - ch.qos.logback:logback-core:1.2.12 (transitive via org.springframework.boot:spring-boot-starter-web declared at pom.xml:32)\n\nRecommended fix:\n  - Upgrade ch.qos.logback:logback-core to 1.5.33 or a later non-vulnerable version"
+      },
+      "storyPoint": 1
+    },
+    {
+      "id": "CWE-606",
+      "title": "Unchecked Input for Loop Condition",
+      "category": "Code Quality",
+      "severity": "potential",
+      "description": "The product does not properly check inputs that are used for loop conditions, potentially leading to a denial of service or other consequences because of excessive looping.",
+      "evidence": {
+        "files": [
+          "src/main/java/com/photoalbum/controller/HomeController.java:68",
+          "src/main/resources/application.properties:30"
+        ],
+        "explanation": "HomeController.uploadPhotos iterates over every MultipartFile supplied by the request without enforcing the configured app.file-upload.max-files-per-upload limit of 10. The attacker-controlled collection therefore controls the number of per-file service/database operations performed for one upload request."
+      },
+      "storyPoint": 3
+    },
+    {
+      "id": "CWE-778",
+      "title": "Insufficient Logging",
+      "category": "Credentials & Secrets",
+      "severity": "potential",
+      "description": "When a security-critical event occurs, the product either does not record the event or omits important details about the event when logging it.",
+      "evidence": {
+        "files": [
+          "src/main/java/com/photoalbum/config/SecurityConfig.java:45",
+          "src/main/java/com/photoalbum/config/SecurityConfig.java:60"
+        ],
+        "explanation": "SecurityConfig.securityFilterChain enables HTTP Basic authentication for upload and delete operations but does not configure an authentication success/failure handler, event listener, or audit logger. The application source has no authentication event logging, so failed credential attempts are not recorded for monitoring or investigation."
+      },
+      "storyPoint": 3
+    },
+    {
+      "id": "CWE-434",
+      "title": "Unrestricted Upload of File with Dangerous Type",
+      "category": "File & Path Security",
+      "severity": "mandatory",
+      "description": "The product allows the upload or transfer of dangerous file types that are automatically processed within its environment.",
+      "evidence": {
+        "files": [
+          "src/main/java/com/photoalbum/service/impl/PhotoServiceImpl.java:88",
+          "src/main/java/com/photoalbum/controller/PhotoFileController.java:64"
+        ],
+        "explanation": "PhotoServiceImpl.uploadPhoto accepts the client-provided MultipartFile content type against an allowlist but does not verify the uploaded bytes against that type; the bytes are persisted and later returned by PhotoFileController using the stored client-provided MIME type. This permits content that is not actually a permitted image to pass the type check."
+      },
+      "storyPoint": 8
+    },
+    {
+      "id": "CWE-79",
+      "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "category": "Injection Attacks",
+      "severity": "optional",
+      "description": "The product does not neutralize or incorrectly neutralizes user-controllable input before it is placed in output that is used as a web page that is served to other users.",
+      "evidence": {
+        "files": [
+          "src/main/resources/static/js/upload.js:185",
+          "src/main/resources/static/js/upload.js:189"
+        ],
+        "explanation": "createPhotoCard interpolates photo.originalFileName, which originates from the uploaded file name, directly into HTML attributes and element content. The resulting string is inserted into the page with insertAdjacentHTML in displayNewPhotos, allowing a crafted uploaded filename to inject markup or script into the gallery."
+      },
+      "storyPoint": 8
+    }
+  ]
+}
