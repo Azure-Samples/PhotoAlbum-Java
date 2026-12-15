@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "description": "Tasks for the Photo Album mandatory security remediation plan.",
+  "tasks": [
+    {
+      "type": "security",
+      "id": "001-security",
+      "description": "Verify and remediate the assessment's mandatory security findings. Addresses CWE-434 and CVEs: CVE-2016-1000027, CVE-2024-38821, CVE-2025-24813, CVE-2026-22732, CVE-2026-40477, CVE-2026-40478, CVE-2026-41293, CVE-2026-41901, CVE-2026-43512, CVE-2026-43515, CVE-2026-47884, CVE-2026-55276, CVE-2026-65182, CVE-2026-65905, CVE-2026-68525, CVE-2022-1471, CVE-2022-25857, CVE-2022-45868, CVE-2023-6378, CVE-2023-6481, CVE-2024-22243, CVE-2024-22257, CVE-2024-22259, CVE-2024-22262, CVE-2024-34750, CVE-2024-38286, CVE-2024-38816, CVE-2024-38819, CVE-2024-47554, CVE-2024-50379, CVE-2024-56337, CVE-2025-22228, CVE-2025-22235, CVE-2025-41249, CVE-2025-48988, CVE-2025-48989, CVE-2025-52520, CVE-2025-52999, CVE-2025-53506, CVE-2025-55752, CVE-2026-24400, CVE-2026-24734, CVE-2026-24880, CVE-2026-34483, CVE-2026-34487, CVE-2026-40972, CVE-2026-40973, CVE-2026-41284, CVE-2026-41716, CVE-2026-41842, CVE-2026-41845, CVE-2026-41849, CVE-2026-41850, CVE-2026-42498, CVE-2026-43513, CVE-2026-53404, CVE-2026-54512, CVE-2026-54513, CVE-2026-55957, CVE-2026-68494, CVE-2026-89425, CVE-2026-91776, and CVE-2026-91777.",
+      "requirements": "Validate every listed CVE against the resolved Maven dependency and advisory data, including dependency scope and version, because the assessment warns that its AI-generated findings may be inaccurate. Fix applicable findings using patched versions and record evidence for findings that do not apply; do not silently suppress advisories. If a valid fix requires a major-version change, document the dependency, current and proposed versions, and breaking-change risk, and seek approval before exceeding the requested scope. Verify the reported CWE-434 finding at src/main/java/com/photoalbum/service/impl/PhotoServiceImpl.java and src/main/java/com/photoalbum/controller/PhotoFileController.java; where substantiated, safely validate and serve supported image uploads while preserving existing behavior. Rerun the security assessment and confirm no verified mandatory finding remains unresolved. Build and run unit tests and preserve the photo upload, browse, serve, delete, and Oracle persistence behavior. Cloud Readiness results were not included in the supplied report, so do not infer that domain is clean or introduce an unsupported cloud migration task.",
+      "successCriteria": {
+        "passBuild": "true",
+        "passUnitTests": "true"
+      }
+    }
+  ],
+  "metadata": {
+    "planName": "modernization-plan-cloud-agents",
+    "projectName": "Photo Album",
+    "language": "java",
+    "createdAt": "2026-12-15T11:10:08Z",
+    "version": "1.0"
+  }
+}
