@@ -1,0 +1,21 @@
+analysisCoverage: full
+security:
+  minimumCveSeverity: low
+java:
+  assessmentDomains:
+  - java-upgrade
+  - cloud-readiness
+  targetRuntime: openjdk25
+  targetComputeServices:
+  - azure-appservice
+  - azure-container-apps
+  - azure-aks
+  targetOS:
+  - linux
+  - windows
+  enableContainerization: true
+dotnet:
+  assessmentDomains:
+  - cloud-readiness
+  targetComputeServices:
+  - Any
